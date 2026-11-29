@@ -38,7 +38,7 @@
     45.5360893
   ],
   "properties": {
-    "datetime": "2026-11-29T16:58:26Z",
+    "datetime": "2026-11-29T18:17:28Z",
     "title": "Milan — Informal Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/informal_footways.parquet.",
     "oswm:state": "current",
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "1310a542e23707ce1aa8a8fbd22ca0c1b0740a5479570bec23b56e94e877fdac",
+      "oswm:sha256": "bdff0574fa75156be9a354306e18a9f2d4b6f5d6804b2b3b8b0d219dad49886f",
       "oswm:byte_size": 5300
     },
     "visual": {
