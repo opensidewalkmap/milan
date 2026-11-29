@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T18:13:09+00:00",
+    "updated": "2026-11-29T17:06:50+00:00",
     "node_registry": {
       "Data Fetching": "2026-10-13T20:55:20Z",
       "Versioning Data": "2026-11-22T17:26:36Z",
-      "Data Pre-Processing": "2026-11-22T17:26:48Z",
-      "Data Quality Tool": "2026-11-22T17:27:03Z",
-      "Completeness Analysis": "2026-11-11T17:08:23Z",
-      "Statistical Charts": "2026-11-22T17:27:11Z",
+      "Data Pre-Processing": "2026-11-29T16:58:26Z",
+      "Data Quality Tool": "2026-11-29T17:02:59Z",
+      "Completeness Analysis": "2026-11-29T17:06:33Z",
+      "Statistical Charts": "2026-11-29T17:06:50Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T18:13:09Z",
+      "Pipeline Success": "2026-11-28T16:53:00Z",
       "Wiki check for keys": "2026-11-22T17:34:53Z"
     }
   },
@@ -103,16 +103,28 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T18:13:09+00:00",
+    "generated_at": "2026-11-29T17:06:50+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
   },
   "assets": [
+    {
+      "title": "Features Blind",
+      "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_blind.geojson",
+      "metadata": "https://opensidewalkmap.github.io/milan/metadata/hazard_analysis/features_blind.geojson.metadata.json",
+      "media_type": "application/geo+json",
+      "format": "GeoJSON",
+      "byte_size": 60676129,
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "42fa407d1809dd9b31be100c8c0a6b15c164677e34a7cf3d29fa66fbd158bcc2"
+      }
+    },
     {
       "title": "Features Blind",
       "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_blind.parquet",
@@ -123,6 +135,18 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "75cd052fa55da9ca2076ed697cf0e232d12c91f0ea8478bb24830dcaacb9b0a0"
+      }
+    },
+    {
+      "title": "Features Elderly",
+      "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_elderly.geojson",
+      "metadata": "https://opensidewalkmap.github.io/milan/metadata/hazard_analysis/features_elderly.geojson.metadata.json",
+      "media_type": "application/geo+json",
+      "format": "GeoJSON",
+      "byte_size": 58617372,
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "7d556c568a23e7b66e235ac4d992375ede749d142758862a737b781d70f13500"
       }
     },
     {
@@ -139,6 +163,18 @@
     },
     {
       "title": "Features Pedestrian",
+      "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_pedestrian.geojson",
+      "metadata": "https://opensidewalkmap.github.io/milan/metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
+      "media_type": "application/geo+json",
+      "format": "GeoJSON",
+      "byte_size": 58093487,
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "6b97178cc65034aaf590ca246a26d559d11c3954ad89cd2b4745f135798289fa"
+      }
+    },
+    {
+      "title": "Features Pedestrian",
       "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_pedestrian.parquet",
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -147,6 +183,18 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "fcaa54dde0de2af30b6fca438d4d8319bd4da25c359b51b9069654166ad903a7"
+      }
+    },
+    {
+      "title": "Features Wheelchair",
+      "resource": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_wheelchair.geojson",
+      "metadata": "https://opensidewalkmap.github.io/milan/metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
+      "media_type": "application/geo+json",
+      "format": "GeoJSON",
+      "byte_size": 58393016,
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "8c30a400b42a7f372214ab6caf048c9e33fc5e96458e9c918da1aeaba42c039f"
       }
     },
     {
@@ -194,7 +242,7 @@
       "byte_size": 3651,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bcdd84384a7f7ae5ec5c68734124cf4cce62c460bda36bc8c06d5f67d5acc4d3"
+        "value": "c45f0e337d6e9e065323b20256fca5f295e4619d62dbd72ee78e49d145a607af"
       }
     },
     {
@@ -230,7 +278,7 @@
       "byte_size": 2071,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "882de11d70667ec726b3183ba6a7b7fa8874f2c7412c032f148afbf3f752bba9"
+        "value": "58a41eef6f124012f01f6776803fde114f9f0884eec5d5195ebb7c7814513ef1"
       }
     },
     {

@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Milan",
-    "generated_at": "2026-11-11T17:05:23.942333+00:00",
+    "generated_at": "2026-11-29T17:02:38.676549+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -716,51 +716,51 @@
             "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.008214,
-            "max": 22.255989,
-            "mean": 3.064769,
-            "median": 3.378508,
+            "min": 0.019165,
+            "max": 22.30527,
+            "mean": 3.104926,
+            "median": 3.416838,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 35961,
+                    "count": 35071,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 27983,
+                    "count": 27349,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 29682,
+                    "count": 31042,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 1199,
+                    "count": 1372,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 913,
+                    "count": 895,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 1668,
+                    "count": 1677,
                     "color": "#440154"
                 }
             ],
@@ -798,49 +798,49 @@
             "invalid": 55,
             "min": 1.0,
             "max": 45.0,
-            "mean": 2.823464,
+            "mean": 2.826689,
             "median": 2.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 80175,
+                    "count": 80133,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 14894,
+                    "count": 14931,
                     "color": "#51127c"
                 },
                 {
                     "label": "10–<15",
                     "lower": 10.0,
                     "upper": 15.0,
-                    "count": 1862,
+                    "count": 1866,
                     "color": "#832681"
                 },
                 {
                     "label": "15–<20",
                     "lower": 15.0,
                     "upper": 20.0,
-                    "count": 319,
+                    "count": 320,
                     "color": "#b73779"
                 },
                 {
                     "label": "20–<25",
                     "lower": 20.0,
                     "upper": 25.0,
-                    "count": 62,
+                    "count": 61,
                     "color": "#e75263"
                 },
                 {
                     "label": "25–<30",
                     "lower": 25.0,
                     "upper": 30.0,
-                    "count": 27,
+                    "count": 28,
                     "color": "#fc8961"
                 },
                 {
