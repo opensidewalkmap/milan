@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/milan/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "0b57ff8a12bb19ab2e3b9866893ce355b24e084e716a03317e47b7f9ee98e6e1"
+      "value": "554ece0b576b4481aa1bfb6014aed52ba4effd67211b610a068885b9eb517313"
     }
   },
   "links": [

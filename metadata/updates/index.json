@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 367,
+      "byte_size": 353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0b57ff8a12bb19ab2e3b9866893ce355b24e084e716a03317e47b7f9ee98e6e1"
+        "value": "554ece0b576b4481aa1bfb6014aed52ba4effd67211b610a068885b9eb517313"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "862485d3567a7f53311a4789e2ec3285a76c61d64dea6061dd3220125a41fc38"
+        "value": "e1173b22a1181bcd17aea957ff8dbc39ad89f3c2bfc557e0802adf9cb0218107"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 94194,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fda5a7376dd978fe0690f263f4f6dc80a41bbe1f6a7d5849e73504b5b5ceb718"
+        "value": "4146abb4cc73c1912a3dc7afa76048fb7adec5916ca3d078814e17cc2d1411f2"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 2597,
+      "byte_size": 1544,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "58cff465e19251eb7c9d0a759ecb53cf1208822c7a6e0921c8694445d152c818"
+        "value": "17569069058af83b9192a6598eb7131485e4506dc82faed7cb0798a0d207fdf1"
       }
     }
   ],
