@@ -38,7 +38,7 @@
     45.5337184
   ],
   "properties": {
-    "datetime": "2026-11-29T18:17:28Z",
+    "datetime": "2026-12-04T16:59:01Z",
     "title": "Milan — Stairways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/stairways.parquet.",
     "oswm:state": "current",
@@ -48,7 +48,7 @@
     "oswm:feature_count": 2231,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
     "oswm:source_fetched_at": "2026-10-13T20:55:20Z",
-    "oswm:metadata_codebase_commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007"
+    "oswm:metadata_codebase_commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "5b7d2fc1215f167d03cc28e5c07c98aaf6d60079440ef32974cdbb775f0ef707",
-      "oswm:byte_size": 340889,
+      "oswm:sha256": "3e4a9a051637647e670b97950763e4e787af143ff871bbc073f50d05539ce1a0",
+      "oswm:byte_size": 340863,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "0c25747de63ca29a839f84b21661f26285d6321331feefe8f87742bbe3e4232d",
+      "oswm:sha256": "52e04721b613c987aaec36463331aa0d867b9d2a43b6b44f9fe07b62ffef8835",
       "oswm:byte_size": 5236
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/stairways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "85abcc7ea154c6109fb6d5118b30b28003b42f9c443125bd30211d4dbd98c67e",
+      "oswm:byte_size": 12164291,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

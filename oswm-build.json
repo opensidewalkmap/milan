@@ -2,11 +2,11 @@
   "schema_version": 1,
   "build_contract": 1,
   "node": "Milan",
-  "generated_at": "2026-11-29T17:28:15Z",
+  "generated_at": "2026-12-04T17:37:06Z",
   "mode": "rebuild",
   "core": {
     "repository": "kauevestena/oswm_codebase",
-    "sha": "b4d81da73d73a92cbbcd57666ff484f3eb64b007"
+    "sha": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
   },
   "runtime": {
     "schema_version": 1,

@@ -38,7 +38,7 @@
     45.5304789
   ],
   "properties": {
-    "datetime": "2026-11-29T18:17:28Z",
+    "datetime": "2026-12-04T16:59:01Z",
     "title": "Milan — Pedestrian Areas",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/pedestrian_areas.parquet.",
     "oswm:state": "current",
@@ -48,7 +48,7 @@
     "oswm:feature_count": 895,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
     "oswm:source_fetched_at": "2026-10-13T20:55:20Z",
-    "oswm:metadata_codebase_commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007"
+    "oswm:metadata_codebase_commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "c2729fd198c67e6b6d6669e127792553149576ba8ceed3a6c394ff0861fe26ba",
-      "oswm:byte_size": 673609,
+      "oswm:sha256": "9fcb0ffe6c6e1432ec1f5155281b4b81b3f8a2ab4d85a8993a7a97b9887377d0",
+      "oswm:byte_size": 673735,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "472d99af4d118f38d2a58075a9b747758a50e343ccbb7fa8c6ed150ebe105631",
+      "oswm:sha256": "b96c43627302d2034561fcd1c6328ef078e2664fbb36dafbfae72b2ec34f4ffc",
       "oswm:byte_size": 5292
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/pedestrian_areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "3c086c3c78b36d0f0649eb6e463a7d082efe4626215f93b936737267dee368a1",
+      "oswm:byte_size": 19739913,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

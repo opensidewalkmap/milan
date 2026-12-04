@@ -939,6 +939,7 @@ osm_id,feat_type,key,value,commentary
 900821267,way,last_update,29-1-2021,Feature has not been updated in 5 years or more
 900821268,way,last_update,27-1-2021,Feature has not been updated in 5 years or more
 900821269,way,last_update,29-1-2021,Feature has not been updated in 5 years or more
+901099955,way,last_update,30-11-2021,Feature has not been updated in 5 years or more
 901099958,way,last_update,28-1-2021,Feature has not been updated in 5 years or more
 901379542,way,last_update,28-1-2021,Feature has not been updated in 5 years or more
 903711298,way,last_update,23-8-2021,Feature has not been updated in 5 years or more
@@ -1173,6 +1174,7 @@ osm_id,feat_type,key,value,commentary
 970644486,way,last_update,5-8-2021,Feature has not been updated in 5 years or more
 970677477,way,last_update,5-8-2021,Feature has not been updated in 5 years or more
 970677483,way,last_update,5-8-2021,Feature has not been updated in 5 years or more
+970677489,way,last_update,29-11-2021,Feature has not been updated in 5 years or more
 971690584,way,last_update,9-8-2021,Feature has not been updated in 5 years or more
 971945897,way,last_update,10-8-2021,Feature has not been updated in 5 years or more
 973727526,way,last_update,16-8-2021,Feature has not been updated in 5 years or more
@@ -1253,3 +1255,9 @@ osm_id,feat_type,key,value,commentary
 997031408,way,last_update,27-10-2021,Feature has not been updated in 5 years or more
 997472359,way,last_update,29-10-2021,Feature has not been updated in 5 years or more
 997752806,way,last_update,30-10-2021,Feature has not been updated in 5 years or more
+1007297776,way,last_update,29-11-2021,Feature has not been updated in 5 years or more
+1007367211,way,last_update,29-11-2021,Feature has not been updated in 5 years or more
+1008680033,way,last_update,2-12-2021,Feature has not been updated in 5 years or more
+1008685771,way,last_update,2-12-2021,Feature has not been updated in 5 years or more
+1008743281,way,last_update,2-12-2021,Feature has not been updated in 5 years or more
+1008897889,way,last_update,3-12-2021,Feature has not been updated in 5 years or more
