@@ -38,7 +38,7 @@
     45.5349237
   ],
   "properties": {
-    "datetime": "2026-12-06T18:16:26Z",
+    "datetime": "2026-12-09T23:26:18Z",
     "title": "Milan — Potential Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/potential_footways.parquet.",
     "oswm:state": "current",
@@ -48,7 +48,7 @@
     "oswm:feature_count": 1294,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
     "oswm:source_fetched_at": "2026-10-13T20:55:20Z",
-    "oswm:metadata_codebase_commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
+    "oswm:metadata_codebase_commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "d9a99efdbef0734ce4edc1cc6045b32eaf536aa8b874cbaba76051748c0ea8cc",
-      "oswm:byte_size": 392795,
+      "oswm:sha256": "a0c0a1316275ffa2a8dcaef885ba46965f0a0c8e9dad408fcd66dd29cfbcb52e",
+      "oswm:byte_size": 392695,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "7adbe05cfe572ab1c1091fb8997e7aa9914849ac953d642b425765c1704449cd",
+      "oswm:sha256": "bc529142cb3b4e57fc5ce3fcf14c0390e4c51f4a103193aabfa187de273ddbe1",
       "oswm:byte_size": 5308
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/potential_footways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "29cf0f29bc2e4e5ce1ced287fc378331949111f5fd9669bae9485469bfc5529d",
+      "oswm:byte_size": 26853992,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

@@ -38,7 +38,7 @@
     45.5360893
   ],
   "properties": {
-    "datetime": "2026-12-06T18:16:26Z",
+    "datetime": "2026-12-09T23:26:18Z",
     "title": "Milan — Informal Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/informal_footways.parquet.",
     "oswm:state": "current",
@@ -48,7 +48,7 @@
     "oswm:feature_count": 806,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
     "oswm:source_fetched_at": "2026-10-13T20:55:20Z",
-    "oswm:metadata_codebase_commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518"
+    "oswm:metadata_codebase_commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "ab07e59fedf703e9b0825eda8b018851e793d4705faa3998a4472433f19bc33c",
-      "oswm:byte_size": 309765,
+      "oswm:sha256": "edf2f305632e1b945d0981978f90684d3697b0868a56c1ced70ecfe93ae0859a",
+      "oswm:byte_size": 309813,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "fd698a766bf0e01e1008b5e2acf2fae3dcf55f338f141a695c00b89148932fe7",
+      "oswm:sha256": "647714d4eec90da20a34021d75e751538b4017e63eba755d895b1aa0c394fe87",
       "oswm:byte_size": 5300
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/informal_footways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "b32a8cf587d7e7a099fcfbe9389e30a71d35de6fce8e53898e0ba00ac8f0d60a",
+      "oswm:byte_size": 13533889,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",
