@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-09T23:34:29+00:00",
+    "updated": "2026-12-13T23:55:08+00:00",
     "node_registry": {
       "Data Fetching": "2026-10-13T20:55:20Z",
       "Versioning Data": "2026-12-06T18:16:13Z",
-      "Data Pre-Processing": "2026-12-09T23:26:18Z",
-      "Data Quality Tool": "2026-12-09T23:30:38Z",
-      "Completeness Analysis": "2026-12-09T23:34:13Z",
-      "Statistical Charts": "2026-12-09T23:34:29Z",
-      "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-04T17:37:06Z",
+      "Data Pre-Processing": "2026-12-13T23:46:20Z",
+      "Data Quality Tool": "2026-12-13T23:50:41Z",
+      "Completeness Analysis": "2026-12-13T23:54:52Z",
+      "Statistical Charts": "2026-12-13T23:55:08Z",
+      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
+      "Pipeline Success": "2026-12-09T23:51:51Z",
       "Wiki check for keys": "2026-12-06T18:26:35Z"
     }
   },
@@ -101,11 +101,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-09T23:34:29+00:00",
+    "generated_at": "2026-12-13T23:55:08+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "commit_date": "2026-12-09T19:30:24-03:00"
+      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "commit_date": "2026-12-13T12:31:45-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -117,10 +117,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/crossings.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 26072504,
+      "byte_size": 26066383,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "986eedf31a049bfad98f826b37d907ac3f3284e2cf41718f847644c248e36a48"
+        "value": "6522387a3b3513324d9e762956e8de2ea615a60c157905e5f5f6cca7a4ce58a2"
       }
     },
     {
@@ -129,10 +129,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/informal_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 13533889,
+      "byte_size": 13532576,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b32a8cf587d7e7a099fcfbe9389e30a71d35de6fce8e53898e0ba00ac8f0d60a"
+        "value": "ced7b2b719f330cc91b392a613b467deb5d01862463e9b0e482d698ee9db2b14"
       }
     },
     {
@@ -141,10 +141,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/kerbs.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 22800839,
+      "byte_size": 22803614,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b453a0db1f865eaaaa54828cbf8f973ec5063ed517447abb6a023b37a84d50c8"
+        "value": "f294c9a7e338341452838c618e548d7e7e885f826fdd8d32d6028a8a4ed5ed1d"
       }
     },
     {
@@ -153,10 +153,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/main_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 88807998,
+      "byte_size": 88800651,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3ae0d4990938d7f7d338072d4792b4941b33a5ef8bd8104b91d37558c79c7f2a"
+        "value": "013ab307e79b8eb837ee0c6b8daf8abc554f8b778a1351c3a69e577ebeac96a1"
       }
     },
     {
@@ -165,10 +165,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 19741115,
+      "byte_size": 19740315,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "acd4d2a1af09ef073b7815ce5bcf94cc7ddf4b85effff3756040d0c99e6593fd"
+        "value": "ad9aadc8c6452a8ccf5017ace0abd5d90602987919c652c07f60d3005a2e9c06"
       }
     },
     {
@@ -177,10 +177,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 26853992,
+      "byte_size": 26852470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "29cf0f29bc2e4e5ce1ced287fc378331949111f5fd9669bae9485469bfc5529d"
+        "value": "016d283ffb1eae00740d4112e524a2a48255b5e2143db465ce79cbd0af87b9a8"
       }
     },
     {
@@ -189,10 +189,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/sidewalks.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 64874191,
+      "byte_size": 64847772,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "46c3f7e42f5a25e849ff7376152491837308c95642b87d07ed52c69a156ec1c6"
+        "value": "395ab9750701a99c684ce82082ed8c132d9cb25ff667b0a68f72d5bbb3b1594e"
       }
     },
     {
@@ -201,10 +201,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/stairways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 12163822,
+      "byte_size": 12163179,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e11f9cbe19a7bcf69725df942bb2571a3bd310b35b62c41afcaf6ea5680bb642"
+        "value": "b4e8a6cfd57fff9fcd3f4237fa68de25d1a7bbecdcf3f195d639da3fb4a39738"
       }
     },
     {
@@ -216,7 +216,7 @@
       "byte_size": 1660,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7c7ee853ca286dee6de3be649b83246995b468f5aee8e81afdd41499753a94e3"
+        "value": "301908b7c4852aaa345a420e2d59cf2d8bae1a496b681eb1647a826e31b51c30"
       }
     }
   ],
