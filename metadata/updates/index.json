@@ -65,17 +65,17 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T23:55:08+00:00",
+    "updated": "2026-12-14T01:31:34+00:00",
     "node_registry": {
       "Data Fetching": "2026-10-13T20:55:20Z",
-      "Versioning Data": "2026-12-06T18:16:13Z",
-      "Data Pre-Processing": "2026-12-13T23:46:20Z",
-      "Data Quality Tool": "2026-12-13T23:50:41Z",
+      "Versioning Data": "2026-12-14T01:22:39Z",
+      "Data Pre-Processing": "2026-12-14T01:22:57Z",
+      "Data Quality Tool": "2026-12-14T01:23:20Z",
       "Completeness Analysis": "2026-12-13T23:54:52Z",
-      "Statistical Charts": "2026-12-13T23:55:08Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-09T23:51:51Z",
-      "Wiki check for keys": "2026-12-06T18:26:35Z"
+      "Statistical Charts": "2026-12-14T01:23:30Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-14T00:12:09Z",
+      "Wiki check for keys": "2026-12-14T01:31:34Z"
     }
   },
   "lineage": {
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:55:08+00:00",
+    "generated_at": "2026-12-14T01:31:34+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -141,7 +141,7 @@
       "byte_size": 3369,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "23c7151ca17bd905f5a3403521da6ba2d78f5f3fbdf5f7fc4da24524ebf8ff6b"
+        "value": "90d835d441472f57309707700bad73284c17370937b7ece4f70d4cc36116dc03"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b199e34ae4fc1b4c3c03b1ac55264bff10f56eec85ec39f2fcc4921fd6ed093a"
+        "value": "9de2abb11b825dbfd5a8867793703187498409186e142a0438c550bbf592b7d2"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 94194,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3b70491dfe48fabebca838bc91de834fddaf1f6c4a9e3ff42416f24659037c56"
+        "value": "ff8caff3392877b680aadff10d34dae32ab2569224c1a9270b90d7e48e865a56"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 2811,
+      "byte_size": 2203,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "c4b749a821ade33562f28d2e39a391f854dc6076ca444a283f76264bc2d972c6"
+        "value": "bbd464fa46af39e4a7b66c456b8300e55e24bc324664187b9a49a46975fc0a6e"
       }
     }
   ],

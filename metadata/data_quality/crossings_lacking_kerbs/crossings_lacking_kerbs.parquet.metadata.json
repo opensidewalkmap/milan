@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T23:55:08+00:00",
+    "updated": "2026-12-14T01:31:34+00:00",
     "node_registry": {
       "Data Fetching": "2026-10-13T20:55:20Z",
-      "Versioning Data": "2026-12-06T18:16:13Z",
-      "Data Pre-Processing": "2026-12-13T23:46:20Z",
-      "Data Quality Tool": "2026-12-13T23:50:41Z",
+      "Versioning Data": "2026-12-14T01:22:39Z",
+      "Data Pre-Processing": "2026-12-14T01:22:57Z",
+      "Data Quality Tool": "2026-12-14T01:23:20Z",
       "Completeness Analysis": "2026-12-13T23:54:52Z",
-      "Statistical Charts": "2026-12-13T23:55:08Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-09T23:51:51Z",
-      "Wiki check for keys": "2026-12-06T18:26:35Z"
+      "Statistical Charts": "2026-12-14T01:23:30Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-14T00:12:09Z",
+      "Wiki check for keys": "2026-12-14T01:31:34Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:55:08+00:00",
+    "generated_at": "2026-12-14T01:31:34+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/milan/data/data_quality/crossings_lacking_kerbs/crossings_lacking_kerbs.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 155901,
+    "byte_size": 155902,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "a5c5b3b605ef20b8b3c6a81d4b9626e909fbd694b54f028ee865e8e15ea6f302"
+      "value": "4cba2d89f2738c8115584ebb38977732747ecf57f1cfb57a1186bf2f9687a08c"
     }
   },
   "links": [
