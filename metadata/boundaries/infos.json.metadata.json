@@ -65,7 +65,7 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-16T13:49:41+00:00",
+    "updated": "2026-12-16T14:05:24+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-14T01:22:39Z",
@@ -73,8 +73,8 @@
       "Data Quality Tool": "2026-12-16T13:48:20Z",
       "Completeness Analysis": "2026-12-16T13:49:15Z",
       "Statistical Charts": "2026-12-16T13:49:41Z",
-      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-14T00:12:09Z",
+      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "Pipeline Success": "2026-12-16T14:05:24Z",
       "Wiki check for keys": "2026-12-14T01:31:34Z"
     }
   },
@@ -96,7 +96,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T13:49:41+00:00",
+    "generated_at": "2026-12-16T14:05:24+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
