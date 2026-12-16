@@ -1,3 +1,8 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/europe/italy/nord-ovest/updates",
+    "sequence": 4060,
+    "sha256": "8456a69c8dfb62cc084cefec936797ae80212183125d4fb43d0b98ed3970055d",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T13:48:48Z"
 }

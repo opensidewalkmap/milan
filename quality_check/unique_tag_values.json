@@ -199,6 +199,7 @@
             "2025-09-26",
             "2026-04-18",
             "2024-12-12",
+            "2026-10-25",
             "2026-02-09",
             "2025-12-12",
             "2025-03-28",
@@ -235,11 +236,10 @@
             "Maciachini M3",
             "Valassina",
             "Nizza",
-            "Via Farini V.le Stelvio",
             "Via Farini - Viale Stelvio",
             "Bignami M5",
             "Via Pulci - Viale Sarca",
-            "Parmenide",
+            "Tremelloni",
             "Precotto M1",
             "Tremelloni-Anassagora",
             "Corso Colombo - Piazzale Cantore",
@@ -387,7 +387,7 @@
             "Monumentale M5",
             "Arena",
             "Piazza Lega Lombarda",
-            "V.le Montello",
+            "Viale Montello",
             "Piazzale Baiamonti",
             "Via Lodovico il Moro - Cavalcavia Don Milani",
             "Piazzale Martini",
@@ -398,7 +398,6 @@
             "Viale Monte Nero - Via Pier Lombardo",
             "Largo Augusto",
             "Corvetto",
-            "Viale Montello",
             "Largo D'Ancona",
             "Piazza Monte Falterona",
             "Viale Bligny",
@@ -468,9 +467,9 @@
             "Viale Ungheria, 20",
             "Viale Ungheria",
             "Viale Fulvio Testi - Via La Farina",
-            "Via Farini Via Alserio",
             "Piazza Negrelli",
             "Via L. il Moro Via Guintellino",
+            "Via Lodovico il Moro - Via Guintellino",
             "V.le M.te Grappa Via Gioia",
             "Stazione Garibaldi M2 M5",
             "Cascina Gobba M2",
@@ -534,6 +533,7 @@
             "P.le Aquileia",
             "Piazzale Aquileia",
             "Corso Italia - Via Lusardi",
+            "Moscova M2",
             "Via Moscova Via Solferino",
             "Tricolore M4",
             "Piazza Risorgimento",
@@ -569,6 +569,7 @@
             "Via C. Morrone - Via Modena",
             "P.le Bacone",
             "Via Piccinini - V.le Abruzzi",
+            "Piazzale Loreto Via Pergolesi",
             "C.so Sempione Via Procaccini",
             "Piazza Gramsci",
             "Piazza Ghirlandaio",
@@ -645,6 +646,7 @@
             "Via Beato Angelico - Via Aselli",
             "Via B. Angelico - Via Aselli",
             "Via B. Angelico Via Aselli",
+            "Via Mezzofanti (Stazione Forlanini M4)",
             "Viale dei Mille - Piazza Novelli",
             "piazza aspari",
             "Via Juvara - Via Vanvitelli",
@@ -659,6 +661,7 @@
             "Via Pacini Via Ponzio",
             "Via Pacini Via Ponzi",
             "Via Pacini Via Astolfo",
+            "Viale Abruzzi Viale Gran Sasso",
             "Via Pecchio Viale Abruzzi",
             "P.za Aspromonte",
             "Viale Lombardia - Via Vallazze",
@@ -675,6 +678,8 @@
             "Piazzale Loreto Via Padova",
             "Via Padova Via Pasteur",
             "Via Padova Via Predabissi",
+            "Via Padova Via Chavez",
+            "Via Leoncavallo Via Mancinelli",
             "Piazzale Loreto Viale Monza M1 M2",
             "Pasteur M1",
             "Rovereto M1",
@@ -724,6 +729,7 @@
             "Via Quaranta Via Gargano",
             "Via Marco d'Agrate Via Cassano d'Adda",
             "Largo Isarco",
+            "Via Polesine Piazzale Ferrara",
             "Via Bonfadini - Via Del Liri",
             "Via Bonfadini - Via Sordello",
             "Via Bonfandini Via Sordello",
@@ -788,6 +794,7 @@
             "Piazza Trento",
             "viale Ortles via Calabiana",
             "via Benaco via Vallarsa",
+            "Via Forze Armate - Viale Pisa",
             "Via Primaticcio Viale Forze Armate",
             "Esculapio",
             "Via Litta Modigliani Via Salemi",
@@ -841,6 +848,7 @@
             "Via dei Missaglia Via Feraboli",
             "Piazzale Cimitero Maggiore",
             "Tremelloni-Tognazzi",
+            "V.le Sarca V.le Venosta",
             "Viale Testi Via Santa Marcellina",
             "V.le Sarca Via Pianell",
             "Via Pianell Via Ugolini",
@@ -860,7 +868,7 @@
             "V.le Testi - V.le Rodi",
             "V.le Suzzani - V.le Berbera",
             "VIA chiese Via Pirelli",
-            "V.le Sarca Via Fumagalli",
+            "Viale Sarca Via Fumagalli",
             "Via Arganini Viale Suzzani",
             "V.le Suzzani V.le Esperia",
             "V.le Suzzani Via Da Bussero",
@@ -910,6 +918,7 @@
             "Via Manzù - Via Cascella",
             "via Manzù via Cascella",
             "Porto di Mare M3",
+            "Via da Seregno - Via pasta",
             "Bruzzano FN",
             "Bruzzano FM",
             "Via Morlotti via Senigallia",
@@ -928,16 +937,16 @@
             "Via Cinquecento via Ravenna",
             "Via d'agrate piazza angilberto",
             "Via Sesto San Giovanni via Porto Corsini",
-            "Via Sesto S.G.via Porto Corsini",
+            "Via Sesto San Giovanni - Via Porto Corsini",
             "16510",
             "Viale Suzzani - via Pianell",
-            "V.le Testi Via Pianell",
             "Viale Testi Via Pianell",
             "V.le Sarca Via Rabolini",
             "V.le Monza Via Erodoto",
             "Argonne M4",
             "Montenapoleone M3",
             "Galleria Manzoni",
+            "Via Imbriani - Via Scalvini",
             "Piazza Sant'Ambrogio",
             "Largo Mahler",
             "Viale Tibaldi - Via Meda",
@@ -1381,7 +1390,6 @@
             "concrete:lanes",
             "gravel",
             "rubber",
-            "yes",
             "milanese_paving"
         ],
         "barrier": [
@@ -1443,9 +1451,12 @@
             "da controllare quale sia la pista ciclabile e quale la pedonale",
             "Verificare lo stato della viabilità dopo la chiusura del cantiere"
         ],
-        "segregated": [
-            "no",
-            "yes"
+        "traffic_calming": [
+            "table",
+            "island"
+        ],
+        "maxspeed": [
+            "30"
         ],
         "bench": [
             "no",
@@ -1466,7 +1477,8 @@
             "24/7"
         ],
         "public_transport": [
-            "platform"
+            "platform",
+            "stop_area"
         ],
         "shelter": [
             "no",
@@ -1486,10 +1498,6 @@
         ],
         "material": [
             "marble"
-        ],
-        "traffic_calming": [
-            "table",
-            "island"
         ],
         "note:access": [
             "area pedonale eccetto biciclette"
@@ -1528,6 +1536,9 @@
             "Via Legnano - Piazza Lega Lombarda",
             "Corso Sempione, 3"
         ],
+        "alt_name": [
+            "Via Farini"
+        ],
         "comment:it": [
             "con indicatore tempo di attesa",
             "pensilina doppia",
@@ -1557,6 +1568,7 @@
             "2026-02-27",
             "2026-05-20",
             "2026-06-02",
+            "2026-12-10",
             "2026-03-31",
             "2026-09-17",
             "2026-03-21",
@@ -1600,10 +1612,13 @@
             "2026-02-12",
             "2026-01-24",
             "2026-05-24",
+            "2026-10-30",
             "2026-06-14",
+            "2026-10-29",
             "2026-03-16",
             "2026-06-10",
             "2026-05-17",
+            "2026-11-03",
             "2026-04-10",
             "2026-02-20",
             "2026-02-10",
@@ -1611,6 +1626,7 @@
             "2026-09-29",
             "2026-07-02",
             "2026-02-18",
+            "2026-12-15",
             "2026-03-05",
             "2026-09-28",
             "2026-09-04",
@@ -1628,8 +1644,10 @@
             "2026-05-06",
             "2026-05-07",
             "2026-08-18",
+            "2026-10-16",
             "2026-03-13",
             "2025-12-12",
+            "2026-12-05",
             "2026-02-22",
             "2026-03-23",
             "2026-05-27",
@@ -1644,6 +1662,7 @@
             "2026-05-10",
             "2026-04-08",
             "2026-05-31",
+            "2026-12-04",
             "2026-08-02",
             "2026-07-04",
             "2026-09-26",
@@ -1659,9 +1678,6 @@
         "dog": [
             "leashed"
         ],
-        "alt_name": [
-            "Via Farini"
-        ],
         "check_date:bench": [
             "2026-03-15",
             "2026-05-16",
@@ -1676,10 +1692,20 @@
             "2026-05-04",
             "2026-04-22"
         ],
+        "covered": [
+            "yes",
+            "no",
+            "building_arcade",
+            "arcade",
+            "colonnade",
+            "booth",
+            "partial"
+        ],
         "check_date:bin": [
             "2024-10-09",
             "2024-10-07",
             "2026-05-26",
+            "2026-10-25",
             "2024-10-14",
             "2025-12-12",
             "2026-03-01",
@@ -1700,6 +1726,7 @@
             "2025-09-26",
             "2024-11-15",
             "2024-12-12",
+            "2026-10-25",
             "2024-08-23",
             "2025-12-12",
             "2025-03-28",
@@ -1714,24 +1741,23 @@
             "yes",
             "no"
         ],
-        "covered": [
-            "yes",
-            "no",
-            "building_arcade",
-            "arcade",
-            "colonnade",
-            "booth",
-            "partial"
+        "height": [
+            "0"
         ],
         "comment": [
             "flat metallic bridge",
             "access possible only when the underground station is open"
         ],
         "network": [
-            "STIBM"
+            "STIBM",
+            "Azienda Trasporti Milanesi S.p.A. (ATM)"
         ],
         "network:wikidata": [
             "Q65125405"
+        ],
+        "segregated": [
+            "no",
+            "yes"
         ],
         "footway": [
             "sidewalk"
@@ -1790,15 +1816,12 @@
             "7271_43761",
             "6361_16581"
         ],
-        "maxspeed": [
-            "30"
+        "lanes": [
+            "2"
         ],
         "maxwidth": [
             "1.7 m",
             "1.2 m"
-        ],
-        "height": [
-            "0"
         ],
         "cycleway": [
             "shared",
@@ -1977,9 +2000,6 @@
             "yes",
             "no"
         ],
-        "lanes": [
-            "2"
-        ],
         "area": [
             "yes"
         ],
@@ -2021,11 +2041,16 @@
         ],
         "service": [
             "alley",
+            "driveway",
             "parking_aisle"
         ],
         "cycleway:surface": [
             "asphalt",
             "sett"
+        ],
+        "bridge": [
+            "yes",
+            "viaduct"
         ],
         "loc_name": [
             "Ponte di Ferro"
@@ -2041,10 +2066,6 @@
         "ramp": [
             "yes",
             "no"
-        ],
-        "bridge": [
-            "yes",
-            "viaduct"
         ],
         "embankment": [
             "yes"
@@ -2064,9 +2085,6 @@
         ],
         "noname": [
             "yes"
-        ],
-        "cycleway:width": [
-            "3"
         ],
         "surface:details": [
             "sett"
@@ -2090,6 +2108,13 @@
         ],
         "stroller": [
             "yes"
+        ],
+        "cycleway:width": [
+            "3",
+            "2.4"
+        ],
+        "source:cycleway:width": [
+            "ARCore"
         ],
         "location": [
             "roof"
@@ -2325,9 +2350,8 @@
             "da misurare in campo",
             "position, dovrebbe essere un po' più a est"
         ],
-        "segregated": [
-            "no",
-            "yes"
+        "traffic_calming": [
+            "table"
         ],
         "bench": [
             "yes"
@@ -2356,9 +2380,6 @@
             "bing",
             "survey"
         ],
-        "traffic_calming": [
-            "table"
-        ],
         "note:access": [
             "area pedonale eccetto biciclette"
         ],
@@ -2385,6 +2406,11 @@
         "check_date:shelter": [
             "2026-05-26"
         ],
+        "covered": [
+            "no",
+            "arcade",
+            "yes"
+        ],
         "check_date:lit": [
             "2025-01-08",
             "2024-11-15",
@@ -2393,9 +2419,8 @@
         "railway": [
             "crossing"
         ],
-        "covered": [
+        "segregated": [
             "no",
-            "arcade",
             "yes"
         ],
         "footway": [
@@ -2433,6 +2458,9 @@
             "2155_18533",
             "5421_22428",
             "7443_55933"
+        ],
+        "footway:crossing:markings": [
+            "zebra"
         ],
         "cycleway": [
             "segregated",
@@ -2477,6 +2505,7 @@
             "2026-04-13",
             "2026-04-22",
             "2026-07-16",
+            "2026-10-23",
             "2020-12-20",
             "2021-03-30"
         ],
@@ -2505,8 +2534,8 @@
         "noname": [
             "yes"
         ],
-        "cycleway:width": [
-            "3"
+        "path": [
+            "crossing"
         ],
         "passing_places": [
             "no",
@@ -2519,14 +2548,14 @@
             "yes",
             "no"
         ],
+        "cycleway:width": [
+            "3"
+        ],
         "location": [
             "roof"
         ],
         "historic": [
             "yes"
-        ],
-        "path": [
-            "crossing"
         ],
         "check_date:smoothness": [
             "2026-04-17",
@@ -2548,9 +2577,6 @@
         "cycleway:crossing:markings": [
             "dots"
         ],
-        "footway:crossing:markings": [
-            "zebra"
-        ],
         "surface:colour": [
             "red"
         ],
@@ -2563,8 +2589,8 @@
     },
     "kerbs": {
         "crossing": [
-            "uncontrolled",
             "traffic_signals",
+            "uncontrolled",
             "marked",
             "zebra",
             "unmarked"
@@ -2615,6 +2641,7 @@
             "459273725357872",
             "219874076306587",
             "1365847767116494",
+            "295141845419713",
             "315885399884352",
             "2730278297214292",
             "4011713702276782",
@@ -2625,9 +2652,9 @@
             "285020829988930",
             "152242786867811",
             "478855033345460",
+            "881349986055230",
             "312420963867664",
             "289869032786944",
-            "295141845419713",
             "324016685993453",
             "484773819644758",
             "286463463142557",
@@ -2647,6 +2674,7 @@
             "2019-10-08",
             "2019-07-18",
             "2019-12-24",
+            "2020-03-04",
             "2020-01-05",
             "2020-10-16",
             "2019-07-04",
@@ -2657,7 +2685,6 @@
             "2019-08-18",
             "2020-01-12",
             "2020-06-09",
-            "2020-03-04",
             "2020-02-09",
             "2020-07-12"
         ],
@@ -2730,6 +2757,7 @@
             "2024-01-04",
             "2025-02-26",
             "2026-03-15",
+            "2026-11-16",
             "2026-10-10",
             "2026-03-08",
             "2026-02-25",
@@ -2813,7 +2841,9 @@
             "2026-05-25",
             "2026-09-15",
             "2026-04-01",
-            "2026-04-08"
+            "2026-04-08",
+            "2026-10-23",
+            "2026-11-01"
         ],
         "check_date:traffic_signals:sound": [
             "2025-07-11"
@@ -2850,14 +2880,15 @@
         ],
         "barrier": [
             "kerb",
+            "bollard;kerb",
             "asphalt",
             "bollard",
             "raised"
         ],
         "kerb": [
             "lowered",
-            "raised",
             "flush",
+            "raised",
             "no",
             "flush;lowered",
             "lowered;flush",
@@ -2877,6 +2908,10 @@
             "perché differenza per surface?",
             "da controllare in campo",
             "cantiere"
+        ],
+        "traffic_calming": [
+            "choker",
+            "table"
         ],
         "bench": [
             "yes",
@@ -2911,10 +2946,6 @@
             "reinforced_concrete",
             "asphalt"
         ],
-        "traffic_calming": [
-            "choker",
-            "table"
-        ],
         "vehicle": [
             "no"
         ],
@@ -2943,6 +2974,15 @@
         ],
         "railway": [
             "tram_crossing"
+        ],
+        "height": [
+            "0.03 m",
+            "0.02 m",
+            "0.00 m",
+            "0.05",
+            "0.1",
+            "0.4",
+            "35"
         ],
         "check_date:kerb": [
             "2025-07-11",
@@ -3051,16 +3091,8 @@
             "fountain"
         ],
         "layer": [
+            "2",
             "1"
-        ],
-        "height": [
-            "0.03 m",
-            "0.02 m",
-            "0.00 m",
-            "0.05",
-            "0.1",
-            "0.4",
-            "35"
         ],
         "passenger_information_display:speech_output": [
             "no"
@@ -3085,6 +3117,9 @@
             "1.10",
             "15"
         ],
+        "flashing_lights": [
+            "no"
+        ],
         "fixme:it": [
             "Probabile doppione"
         ],
@@ -3096,14 +3131,14 @@
             "1.00 m",
             "2.10m"
         ],
-        "flashing_lights": [
-            "no"
-        ],
         "traffic_signals:countdown": [
             "no"
         ],
         "traffic_signals:minimap": [
             "no"
+        ],
+        "two_sided": [
+            "yes"
         ],
         "area": [
             "yes"
@@ -3116,9 +3151,6 @@
         ],
         "landuse": [
             "grass"
-        ],
-        "two_sided": [
-            "yes"
         ]
     },
     "other_footways": {
@@ -3249,6 +3281,7 @@
             "no"
         ],
         "check_date": [
+            "2026-11-24",
             "2024-09-28",
             "2026-04-29",
             "2026-04-11",
@@ -3327,6 +3360,9 @@
             "Parco pubblico Bassini",
             "Piazzale Governo Provvisorio",
             "Piazza Remo Cantoni",
+            "Piazzale Libia",
+            "Piazza Miani",
+            "Piazza Ermete Novelli",
             "Via Pasquale Fornari",
             "Via Giovanni da Procida",
             "Via Massaua",
@@ -3391,7 +3427,6 @@
             "Piazza San Giovanni",
             "Via Antonio Romanò",
             "Via Fratelli Beolchi",
-            "Via Gino Pollini",
             "Via Valbrona",
             "Via del Progresso",
             "Via San Basilio",
@@ -3532,6 +3567,8 @@
             "Piazzetta Reale",
             "Via San Carpoforo",
             "Viale Puglie",
+            "Via Giuditta Pasta",
+            "Strada di Arroccamento Nord",
             "Galleria De Cristoforis",
             "Via Passarella",
             "Via San Tomaso",
@@ -3639,6 +3676,7 @@
             "Via Val Cannobina",
             "Piazza Ospedale Maggiore",
             "Via Arturo Colautti",
+            "Via Spezia",
             "Via Giuseppe Ripamonti",
             "Via Antonio Banfi",
             "Piazzetta Enrico Cuccia",
@@ -3750,6 +3788,7 @@
             "Piazza Enrico Bottini",
             "Via dell'Ambrosiana",
             "Passerella San Cristoforo al Naviglio",
+            "Via Adriano",
             "Via Giovanni Pascoli",
             "Via Giovanni Verga",
             "Via Laura Orvieto",
@@ -3875,7 +3914,6 @@
             "Via Giovanni Cena",
             "Via Ennio",
             "Via Manzano",
-            "Piazzale Libia",
             "Viale Piero e Alberto Pirelli",
             "Via Geremia Meleri",
             "Via Camillo Golgi",
@@ -3926,7 +3964,6 @@
             "Via Costantino Baroni",
             "Via San Vigilio",
             "Via Paul Valery",
-            "Via Giuditta Pasta",
             "Viale Congresso Cispadano",
             "Via Madonnina",
             "Via Domenico Berra",
@@ -3958,6 +3995,7 @@
             "Via Lorenzo Bartolini",
             "Via Manlio e Gioacchino Savaré",
             "Via Cardinale Federico",
+            "Via privata Gaspare Bugatti",
             "Via Parma",
             "Business Park",
             "Via Mario Borsa",
@@ -3967,6 +4005,7 @@
             "Via Luca Beltrami",
             "Piazzetta Gian Giacomo Cavazzi della Somaglia",
             "Viale Certosa",
+            "Via Giovanni Battista Grassi",
             "Via Stefano Siccoli",
             "Via Benedetto Brin",
             "Via Abbondio Sangiorgio",
@@ -4000,7 +4039,6 @@
             "Via Fratelli Fraschini",
             "Via Giorgio Marazzani",
             "Largo Enrico Bigatti",
-            "Strada di Arroccamento Nord",
             "Via Luciano Berio",
             "Via Aldo Rossi",
             "Via Giovanni Calvino",
@@ -4080,6 +4118,7 @@
             "Viale Fulvio Testi",
             "Via Neera",
             "Via Varesina",
+            "Via Olgetta",
             "Via Don Primo Mazzolari",
             "Piazza dei Volontari",
             "Via Giovanni Gentile",
@@ -4162,7 +4201,7 @@
             "Corte Sud",
             "Corte Nord",
             "Via Angelo Rizzoli",
-            "Viale del Bene",
+            "Spazio del Dialogo",
             "Nuovo accesso M3",
             "via Passerini",
             "Via Monte Rotondo",
@@ -4177,13 +4216,14 @@
             "Piazza Giorgio Ceruti",
             "piazza Ghirlandaio",
             "V.le Bezzi Via Trivulzio",
+            "via panche",
             "Passeggiata Emenuela Setti Carraro",
             "Piazza Cesare Stovani",
             "Strada della Carità",
-            "Largo Dario Fo"
+            "Largo Dario Fo",
+            "Via Gino Pollini"
         ],
         "operator": [
-            "Autosilo San Barnaba",
             "ATM"
         ],
         "ref": [
@@ -4245,10 +4285,10 @@
             "stone",
             "chipseal",
             "graound;grass",
-            "see",
             "metal_grid",
             "woodchips",
-            "tiles"
+            "tiles",
+            "plastic"
         ],
         "barrier": [
             "gate",
@@ -4416,11 +4456,20 @@
             "da misurare in campo",
             "check if it is also open to bicycle"
         ],
-        "locked": [
-            "no",
-            "yes"
+        "traffic_calming": [
+            "chicane",
+            "table"
         ],
-        "segregated": [
+        "maxspeed": [
+            "50",
+            "30",
+            "25",
+            "15",
+            "10",
+            "20",
+            "40"
+        ],
+        "locked": [
             "no",
             "yes"
         ],
@@ -4439,7 +4488,8 @@
         "lit": [
             "yes",
             "no",
-            "24/7"
+            "24/7",
+            "limited"
         ],
         "public_transport": [
             "platform"
@@ -4500,10 +4550,6 @@
             "2.7",
             "3",
             "1.8"
-        ],
-        "traffic_calming": [
-            "chicane",
-            "table"
         ],
         "image": [
             "https://web.archive.org/web/20250517212234if_/https://streetcomplete.app/p/209577.jpg",
@@ -4600,6 +4646,7 @@
             "Q2979",
             "Q1858775",
             "Q94413748",
+            "Q8611",
             "Q3771321",
             "Q1432734",
             "Q630",
@@ -4725,6 +4772,7 @@
             "Milano"
         ],
         "addr:housenumber": [
+            "32",
             "16",
             "5",
             "9/a",
@@ -4746,7 +4794,7 @@
             "18",
             "15",
             "19",
-            "32"
+            "3"
         ],
         "addr:postcode": [
             "20133",
@@ -4757,9 +4805,11 @@
             "20132",
             "20126",
             "20158",
-            "20143"
+            "20143",
+            "20162"
         ],
         "addr:street": [
+            "Piazza Leonardo da Vinci",
             "Via Giovanni Celoria",
             "Via Copernico",
             "Via Francesco Algarotti",
@@ -4769,7 +4819,6 @@
             "Via Giovanni Cimabue",
             "Via Mecenate",
             "Via don Giovanni Calabria",
-            "Piazza Leonardo da Vinci",
             "Via Sant'Erlembaldo",
             "Via Umberto Masotto",
             "Via Evaristo Baschenis",
@@ -4778,7 +4827,8 @@
             "Via Giuseppe Candiani",
             "Via Prospero Finzi",
             "Via Lesa",
-            "Via Magolfa"
+            "Via Magolfa",
+            "Piazza dell'Ospedale Maggiore"
         ],
         "addr:country": [
             "IT"
@@ -4789,81 +4839,14 @@
             "Via Amilcare Bonomi",
             "Via Filippo da Liscate",
             "Via dell'Arcivescovado",
+            "Via Olgetta",
             "Vicolo Santa Margherita",
             "Largo La Foppa",
             "Strada Comunale detta dei Prati",
             "Via San Calocero",
             "Via privata Angiolo Maffucci",
-            "Via Olgetta",
-            "Via Capo Rizzuto"
-        ],
-        "comment:it": [
-            "accesso consentito solo durante l'orario di apertura del parco",
-            "senso unico alternato regolato da semaforo",
-            "accesso consentito ai veicoli adibiti alle funzioni religiose",
-            "accesso consentito soltanto durante le ore di apertura della stazione",
-            "la strada è a senso unico per i veicoli (a motore e a non motore) eccetto tram. Per il tram è a doppio senso",
-            "pista ciclabile a doppio senso",
-            "la corsia più a Nord (che va verso W) è marcata in giallo, come corsia riservata;quella sud (che va verso E) p marcata in bianco",
-            "aperto soltanto quando la stazione è aperta",
-            "conduce ai binari sotterranei della stazione (stazione Porta garibaldi sottorranea, detta anche Passante)",
-            "scale fisse e scale mobili sia in salita sia in discesa",
-            "Solo scala mobile, solo in salita, che collega direttamente il piano binari con l'esterno a livello superficie",
-            "con montascale",
-            "Solo scala mobile, solo in salita",
-            "accesso vietato ad autoarticolati ed autotreni",
-            "solo scale mobili. Due scale mobili, una per direzione",
-            "solo scale mobili.",
-            "con indicatore tempo di attesa",
-            "strada sconnessa con solo alcuni parti asfaltate",
-            "senza indicatore tempo di attesa",
-            "la scala ha sul lato Sud (quello di sinistra salendo) un solco che facilita la salita e la discesa con le biciclette",
-            "la scala ha sul lato Nord (quello di desstra salendo) un solco che facilita la salita e la discesa con le biciclette",
-            "scala mobile, solo in discesa",
-            "scala mobile, solo in salita",
-            "aperto solo durante gli orari di apertura della stazione ferroviaria"
-        ],
-        "opening_hours": [
-            "Mo-Fr 07:00-21:00",
-            "Nov-Mar: 07:00-18:00; Apr-Oct: 07:00-19:00",
-            "09:00-18:10",
-            "07:00-20:00",
-            "Tu-Su 10:30-20:00; Mo off",
-            "07:00-20:00; Apr-Sep 07:00-22:00",
-            "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su closed",
-            "Jun-Sep Mo-Su 06:30-23:30; Oct-May PH,Mo-Su 06:30-21:00",
-            "Mo-Su 09:00-21:00",
-            "24/7",
-            "Nov-Mar Mo-Su 07:00-18:00, Apr-Oct Mo-Su 07:00-19:00",
-            "Mo-Su 07:00-20:00",
-            "Jan-Feb 09:00-17:00; Mar 09:00-18:00; Apr-Sep 09:00-19:00; Oct 09:00-18:00; Nov-Dec 09:00-17:00"
-        ],
-        "traffic_signals:arrow": [
-            "yes",
-            "no"
-        ],
-        "departures_board": [
-            "realtime"
-        ],
-        "check_date:shelter": [
-            "2026-05-21",
-            "2026-09-17",
-            "2026-03-15",
-            "2026-04-24"
-        ],
-        "passenger_information_display": [
-            "yes"
-        ],
-        "automated": [
-            "yes"
-        ],
-        "check_date:opening_hours": [
-            "2025-05-18",
-            "2026-09-21"
-        ],
-        "dog": [
-            "leashed",
-            "yes"
+            "Via Capo Rizzuto",
+            "Via Casasco"
         ],
         "alt_name": [
             "Porta Umberto I",
@@ -4871,6 +4854,7 @@
             "Piazza XXV Aprile",
             "Piazza 24 Maggio",
             "Piazzetta Liberty",
+            "Piazza 5 Giornate",
             "Largo Ansperto",
             "Via Giannone",
             "Piazza Pio XI",
@@ -4912,6 +4896,80 @@
             "Vicolo De Castillia",
             "Via Natta"
         ],
+        "comment:it": [
+            "accesso consentito solo durante l'orario di apertura del parco",
+            "senso unico alternato regolato da semaforo",
+            "accesso consentito ai veicoli adibiti alle funzioni religiose",
+            "accesso consentito soltanto durante le ore di apertura della stazione",
+            "la strada è a senso unico per i veicoli (a motore e a non motore) eccetto tram. Per il tram è a doppio senso",
+            "pista ciclabile a doppio senso",
+            "la corsia più a Nord (che va verso W) è marcata in giallo, come corsia riservata;quella sud (che va verso E) p marcata in bianco",
+            "aperto soltanto quando la stazione è aperta",
+            "conduce ai binari sotterranei della stazione (stazione Porta garibaldi sottorranea, detta anche Passante)",
+            "scale fisse e scale mobili sia in salita sia in discesa",
+            "Solo scala mobile, solo in salita, che collega direttamente il piano binari con l'esterno a livello superficie",
+            "con montascale",
+            "Solo scala mobile, solo in salita",
+            "accesso vietato ad autoarticolati ed autotreni",
+            "solo scale mobili. Due scale mobili, una per direzione",
+            "solo scale mobili.",
+            "con indicatore tempo di attesa",
+            "strada sconnessa con solo alcuni parti asfaltate",
+            "senza indicatore tempo di attesa",
+            "la scala ha sul lato Sud (quello di sinistra salendo) un solco che facilita la salita e la discesa con le biciclette",
+            "la scala ha sul lato Nord (quello di desstra salendo) un solco che facilita la salita e la discesa con le biciclette",
+            "scala mobile, solo in discesa",
+            "scala mobile, solo in salita",
+            "aperto solo durante gli orari di apertura della stazione ferroviaria"
+        ],
+        "opening_hours": [
+            "Mo-Fr 07:00-21:00",
+            "Mo-Fr 07:00-21:00; Sa 07:00-20:00; Su closed",
+            "Nov-Mar: 07:00-18:00; Apr-Oct: 07:00-19:00",
+            "09:00-18:10",
+            "07:00-20:00",
+            "Tu-Su 10:30-20:00; Mo off",
+            "07:00-20:00; Apr-Sep 07:00-22:00",
+            "Jun-Sep Mo-Su 06:30-23:30; Oct-May PH,Mo-Su 06:30-21:00",
+            "Mo-Su 09:00-21:00",
+            "24/7",
+            "Nov-Mar Mo-Su 07:00-18:00, Apr-Oct Mo-Su 07:00-19:00",
+            "Mo-Su 07:00-20:00",
+            "Jan-Feb 09:00-17:00; Mar 09:00-18:00; Apr-Sep 09:00-19:00; Oct 09:00-18:00; Nov-Dec 09:00-17:00"
+        ],
+        "traffic_signals:arrow": [
+            "yes",
+            "no"
+        ],
+        "departures_board": [
+            "realtime"
+        ],
+        "check_date:shelter": [
+            "2026-05-21",
+            "2026-09-17",
+            "2026-03-15",
+            "2026-04-24"
+        ],
+        "passenger_information_display": [
+            "yes"
+        ],
+        "automated": [
+            "yes"
+        ],
+        "locked:conditional": [
+            "no @ (Mo-Fr 07:00-21:00; Sa 07:00-20:00)"
+        ],
+        "source:opening_hours": [
+            "https://www.polimi.it/campus-e-servizi/spazi-e-aule-studio/orari-di-apertura-edifici"
+        ],
+        "check_date:opening_hours": [
+            "2025-05-18",
+            "2026-09-21"
+        ],
+        "dog": [
+            "leashed",
+            "yes"
+        ],
         "name:en": [
             "Filarete Gate",
             "Small Royal Square"
@@ -4924,6 +4982,13 @@
         "source:maxwidth:physical": [
             "ARCore"
         ],
+        "covered": [
+            "yes",
+            "colonnade",
+            "no",
+            "building_passage",
+            "arcade"
+        ],
         "check_date:lit": [
             "2026-04-29"
         ],
@@ -4935,12 +5000,12 @@
         "tram": [
             "yes"
         ],
-        "covered": [
-            "yes",
-            "colonnade",
-            "no",
-            "building_passage",
-            "arcade"
+        "height": [
+            "45",
+            "1.89",
+            "68",
+            "30",
+            "8"
         ],
         "comment": [
             "removable (going down into the surface) for the passage of authorized vehicle",
@@ -4960,6 +5025,7 @@
             "only open when the train station is open",
             "stairs and escaltors, there are two escalator going down and one escalator going up (the one going up is the one in the centre)",
             "steps are 10 + 10 +10 with two small flat interruptions",
+            "consente di raggiungere tutti i binari (dal 1 al 20) della stazione di superfice di Milano Porta Garibaldi, consente anche di raggiungere il Passante nella stazione sotterranea e collega in via Pepe a Nord e in via Ferrari e in via Tazzoli a Sud",
             "access possible for passengers using a valid ticket or a valid travel card",
             "steps are 15 + 20 (from bottom to top)",
             "ztl",
@@ -5025,12 +5091,18 @@
             "3.6",
             "2.7"
         ],
+        "segregated": [
+            "no",
+            "yes"
+        ],
         "footway": [
             "traffic_island",
             "access_aisle",
             "link",
             "yes",
-            "footpath"
+            "footpath",
+            "ramp",
+            "path"
         ],
         "smoothness": [
             "very_bad",
@@ -5117,12 +5189,9 @@
             "-0.75;-1",
             "0;0.5;1;1.5;2;2.5",
             "0.5;1;1.5;2;2.5;3",
-            "0-0.2",
+            "0;0.2",
             "0.2",
-            "0.2-0.5",
-            "0.5-1",
-            "0-1",
-            "0-0.5"
+            "0.2;0.5"
         ],
         "loc_ref": [
             "no",
@@ -5203,7 +5272,6 @@
             "6741_55602",
             "6740_14518",
             "6738_57059;6738_57060",
-            "1745_4178",
             "1434_24542",
             "1398_4371",
             "1398_57550",
@@ -5351,6 +5419,7 @@
             "1_47092",
             "132_6944",
             "4100_41710",
+            "1583_26647",
             "100_0",
             "298_47101",
             "723_23954",
@@ -5472,6 +5541,7 @@
             "2358_29259",
             "1474_22096",
             "1356_44798",
+            "5268_32537",
             "4066_52583",
             "2381_59039",
             "150_0",
@@ -5587,6 +5657,7 @@
             "553_24585",
             "2572_48412",
             "571_36272",
+            "2410_53189",
             "3132_38943",
             "7078_2460",
             "5161_8814",
@@ -5791,6 +5862,7 @@
             "4350_9475",
             "6304_13308",
             "6304_34439",
+            "3351_39404",
             "5136_37291",
             "5136_37292",
             "5136_37289",
@@ -5823,8 +5895,6 @@
             "1114_1786",
             "6741_55603",
             "1436_32352",
-            "7334_39544",
-            "7334_39547",
             "2343_3877",
             "1415_4296",
             "1415_2082",
@@ -5960,6 +6030,7 @@
             "6304_26570",
             "6302_12334",
             "516_30852",
+            "6732_13736",
             "6732_2712",
             "6732_13151",
             "6732_13150",
@@ -6042,6 +6113,7 @@
             "7175_18212",
             "3026_6413",
             "577_36274",
+            "5126_19917",
             "5144_19923",
             "5150_19921",
             "4374_54296",
@@ -6070,6 +6142,7 @@
             "7372_36688",
             "7174_17433",
             "7465_47438",
+            "7465_47287",
             "1441_44104",
             "7334_39533",
             "7334_39542",
@@ -6319,7 +6392,6 @@
             "2376_59044",
             "5297_58395",
             "7492_11176",
-            "7492_55063",
             "2700_56036",
             "99061_58584",
             "2530_56958",
@@ -6348,16 +6420,16 @@
             "5200_49780",
             "4083_832",
             "4351_60095",
-            "6303_47629"
+            "6303_47629",
+            "1745_4178"
         ],
-        "maxspeed": [
-            "50",
-            "30",
-            "25",
-            "15",
-            "10",
-            "20",
-            "40"
+        "junction": [
+            "roundabout"
+        ],
+        "lanes": [
+            "1",
+            "2",
+            "3"
         ],
         "door": [
             "no",
@@ -6369,6 +6441,9 @@
             "step escalator - downward direction only",
             "step escalator - upward direction only",
             "open only when the railway station is open"
+        ],
+        "footway:crossing:markings": [
+            "zebra"
         ],
         "emergency": [
             "yes"
@@ -6383,13 +6458,6 @@
             "1",
             "1.8",
             "1.5"
-        ],
-        "height": [
-            "45",
-            "1.89",
-            "68",
-            "30",
-            "8"
         ],
         "passenger_information_display:speech_output": [
             "no"
@@ -6414,9 +6482,6 @@
             "yes",
             "no",
             "-1"
-        ],
-        "source:opening_hours": [
-            "https://www.polimi.it/campus-e-servizi/spazi-e-aule-studio/orari-di-apertura-edifici"
         ],
         "lift_gate:type": [
             "single"
@@ -6452,6 +6517,9 @@
             "0.3",
             "4.5"
         ],
+        "gate:type": [
+            "sliding"
+        ],
         "bollard:type": [
             "movable"
         ],
@@ -6462,9 +6530,6 @@
             "sufficient",
             "mean",
             "narrow"
-        ],
-        "gate:type": [
-            "sliding"
         ],
         "width:bicycle": [
             "1"
@@ -6478,6 +6543,14 @@
             "no",
             "steps",
             "corridor"
+        ],
+        "access:conditional": [
+            "permit @ (20:00-07:00); delivery @ (05:00-07:00)",
+            "no @ (Oct-Apr 22:00-06:30; May-Sep 23:30-06:30)",
+            "no @ (22:00-06:00)",
+            "no @(Mo-Sa 07:30-09:00, 17:00-19:30; PH off)",
+            "delivery @ (10:30-12:30)",
+            "yes @ (Apr-Oct 07:00-21:00; Nov-Mar 07:00-18:00)"
         ],
         "fixme:it": [
             "Forma approssimata, difficile da verificare perchè coperta",
@@ -6497,7 +6570,8 @@
             "20%",
             "8%",
             "-15%",
-            "-10%"
+            "-10%",
+            "0"
         ],
         "mofa": [
             "yes",
@@ -6553,9 +6627,6 @@
             "Via Salesina",
             "Via Piaggio"
         ],
-        "junction": [
-            "roundabout"
-        ],
         "lane_markings": [
             "no",
             "yes"
@@ -6563,7 +6634,8 @@
         "parking:both": [
             "no",
             "lane",
-            "yes"
+            "yes",
+            "on_kerb"
         ],
         "postal_code": [
             "20122",
@@ -6595,11 +6667,6 @@
             "yes",
             "left"
         ],
-        "lanes": [
-            "1",
-            "2",
-            "3"
-        ],
         "cycleway:left": [
             "no",
             "lane",
@@ -6611,8 +6678,8 @@
             "separate"
         ],
         "parking:both:restriction": [
-            "no_stopping",
-            "no_parking"
+            "no_parking",
+            "no_stopping"
         ],
         "parking:both:orientation": [
             "parallel"
@@ -6725,14 +6792,6 @@
             "separate",
             "no"
         ],
-        "access:conditional": [
-            "permit @ (20:00-07:00); delivery @ (05:00-07:00)",
-            "no @ (Oct-Apr 22:00-06:30; May-Sep 23:30-06:30)",
-            "no @ (22:00-06:00)",
-            "no @(Mo-Sa 07:30-09:00, 17:00-19:30; PH off)",
-            "delivery @ (10:30-12:30)",
-            "yes @ (Apr-Oct 07:00-21:00; Nov-Mar 07:00-18:00)"
-        ],
         "sidewalk:left": [
             "no",
             "separate",
@@ -6811,7 +6870,6 @@
             "2024-10-25",
             "2023-02-04",
             "2021-02-13",
-            "2025-10-08",
             "2023-05-01",
             "2022-12-30",
             "2025-10-15",
@@ -6856,13 +6914,25 @@
         "internet_access": [
             "wlan"
         ],
-        "overtaking": [
-            "no"
+        "hazard": [
+            "air_traffic"
         ],
         "source:maxspeed": [
             "sign",
             "IT:urban",
             "IT:zone30"
+        ],
+        "overtaking": [
+            "no"
+        ],
+        "maxspeed:type": [
+            "IT:urban",
+            "default:urban",
+            "sign",
+            "IT:zone30"
+        ],
+        "motorroad": [
+            "yes"
         ],
         "tunnel": [
             "yes",
@@ -6883,17 +6953,22 @@
             "concrete:plates",
             "concrete"
         ],
-        "maxspeed:type": [
-            "IT:urban",
-            "default:urban",
-            "sign"
+        "zone:maxspeed": [
+            "IT:30"
+        ],
+        "bridge": [
+            "yes",
+            "boardwalk",
+            "covered",
+            "viaduct"
         ],
         "shoulder": [
             "no"
         ],
         "loc_name": [
             "Ponte viola",
-            "Galeria Vittori Emanuel II"
+            "Galeria Vittori Emanuel II",
+            "Solarium"
         ],
         "informal": [
             "yes"
@@ -6908,12 +6983,6 @@
             "no",
             "yes",
             "separate"
-        ],
-        "bridge": [
-            "yes",
-            "boardwalk",
-            "covered",
-            "viaduct"
         ],
         "created_by": [
             "JOSM",
@@ -7088,12 +7157,15 @@
         ],
         "parking:right": [
             "lane",
-            "no",
-            "street_side"
+            "street_side",
+            "no"
         ],
         "parking:right:orientation": [
             "parallel",
             "perpendicular"
+        ],
+        "abandoned:highway": [
+            "tertiary_link"
         ],
         "maxweightrating:hgv": [
             "2.5"
@@ -7108,8 +7180,8 @@
         ],
         "footway:surface": [
             "asphalt",
-            "paving_stones",
             "concrete:lanes",
+            "paving_stones",
             "concrete:plates",
             "concrete",
             "sett"
@@ -7125,12 +7197,12 @@
             "yes",
             "no"
         ],
+        "place": [
+            "square"
+        ],
         "noname": [
             "yes",
             "via Passo Mendola"
-        ],
-        "place": [
-            "square"
         ],
         "lanes:backward": [
             "2",
@@ -7139,24 +7211,19 @@
         "lanes:forward": [
             "1"
         ],
-        "cycleway:width": [
-            "2.5",
-            "2",
-            "1.2",
-            "3"
-        ],
         "leisure": [
             "playground"
         ],
         "surface:details": [
             "sett"
         ],
+        "sac_scale": [
+            "hiking",
+            "strolling"
+        ],
         "parking:left:orientation": [
             "perpendicular",
             "parallel"
-        ],
-        "motorroad": [
-            "yes"
         ],
         "stopping": [
             "no"
@@ -7186,6 +7253,22 @@
         "name:ko": [
             "비아 데이 피콜로미니"
         ],
+        "conveying": [
+            "no",
+            "forward",
+            "reversible",
+            "backward",
+            "both",
+            "yes"
+        ],
+        "path": [
+            "footpath",
+            "crossing",
+            "desire"
+        ],
+        "maxheight:signed": [
+            "no"
+        ],
         "bridge:structure": [
             "suspension",
             "humpback"
@@ -7204,9 +7287,6 @@
             "paving_stones",
             "asphalt"
         ],
-        "maxheight:signed": [
-            "no"
-        ],
         "paving_stones:material": [
             "concrete",
             "stone"
@@ -7216,9 +7296,6 @@
         ],
         "busway": [
             "yes"
-        ],
-        "hazard": [
-            "air_traffic"
         ],
         "passing_places": [
             "no",
@@ -7250,13 +7327,11 @@
         "boundary": [
             "administrative"
         ],
-        "parking:condition:right": [
-            "private",
-            "ticket",
-            "no_parking"
-        ],
-        "parking:condition:right:time_interval": [
-            "Mo-Fr 08:00-19:00"
+        "cycleway:width": [
+            "2",
+            "1.2",
+            "3",
+            "2.5"
         ],
         "source:cycleway:width": [
             "ARCore"
@@ -7277,8 +7352,8 @@
             "2026-04-30"
         ],
         "location": [
-            "roof",
-            "underground"
+            "underground",
+            "roof"
         ],
         "step.condition": [
             "uneven"
@@ -7334,14 +7409,6 @@
         ],
         "note:surface": [
             "made from fossil of ammonite"
-        ],
-        "conveying": [
-            "no",
-            "forward",
-            "reversible",
-            "backward",
-            "both",
-            "yes"
         ],
         "oneway:tram": [
             "no"
@@ -7437,11 +7504,6 @@
             "residents",
             "private"
         ],
-        "path": [
-            "footpath",
-            "crossing",
-            "desire"
-        ],
         "handrail:center": [
             "yes",
             "no"
@@ -7453,10 +7515,6 @@
         "handrail:right": [
             "yes",
             "no"
-        ],
-        "sac_scale": [
-            "hiking",
-            "strolling"
         ],
         "traffic_signals:button_operated": [
             "yes"
@@ -7504,8 +7562,8 @@
         "cycleway:left:oneway": [
             "-1"
         ],
-        "ramp:luggage": [
-            "no"
+        "source:width": [
+            "ARCore"
         ],
         "platform_lift:seat": [
             "no"
@@ -7523,14 +7581,23 @@
             "yes",
             "designated"
         ],
+        "parking:condition:right": [
+            "private",
+            "ticket",
+            "no_parking"
+        ],
+        "parking:condition:right:time_interval": [
+            "Mo-Fr 08:00-19:00"
+        ],
         "parking:left:restriction": [
             "no_parking"
         ],
+        "building:levels": [
+            "1",
+            "2"
+        ],
         "colonnade:left": [
             "open"
-        ],
-        "source:width": [
-            "ARCore"
         ],
         "survey_date": [
             "2014-03"
@@ -7543,9 +7610,6 @@
         ],
         "oneway:2025-05-12-": [
             "-1"
-        ],
-        "abandoned:highway": [
-            "tertiary_link"
         ],
         "frequency": [
             "0"
@@ -7568,9 +7632,6 @@
         "bicycle_road": [
             "yes"
         ],
-        "zone:maxspeed": [
-            "IT:30"
-        ],
         "artwork_type": [
             "mural"
         ],
@@ -7589,6 +7650,9 @@
             "3",
             "42"
         ],
+        "ramp:luggage": [
+            "no"
+        ],
         "ramp:stroller": [
             "yes"
         ],
@@ -7598,21 +7662,11 @@
         "mtb:scale:imba": [
             "0"
         ],
-        "disused:bicycle": [
-            "yes"
-        ],
-        "disused:foot": [
-            "yes"
-        ],
         "stairs": [
             "yes"
         ],
         "ford": [
             "yes"
-        ],
-        "building:levels": [
-            "1",
-            "2"
         ],
         "lanes:bicycle:backward": [
             "1"
@@ -7623,9 +7677,6 @@
         "cycleway:crossing:markings": [
             "dashes",
             "dots"
-        ],
-        "footway:crossing:markings": [
-            "zebra"
         ],
         "check_date:platform_lift": [
             "2022-05-22"
@@ -7638,6 +7689,12 @@
         ],
         "access_aisle": [
             "disabled"
+        ],
+        "disused:bicycle": [
+            "yes"
+        ],
+        "disused:foot": [
+            "yes"
         ],
         "obstacle": [
             "vegetation"

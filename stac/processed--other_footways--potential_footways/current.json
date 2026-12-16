@@ -38,17 +38,17 @@
     45.5349237
   ],
   "properties": {
-    "datetime": "2026-12-14T01:22:57Z",
+    "datetime": "2026-12-16T13:42:07Z",
     "title": "Milan — Potential Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/potential_footways.parquet.",
     "oswm:state": "current",
     "oswm:product": "processed--other_footways--potential_footways",
     "oswm:datetime_semantics": "product-generation",
     "oswm:footprint": "WGS84 envelope of published feature geometries",
-    "oswm:feature_count": 1294,
+    "oswm:feature_count": 1295,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-10-13T20:55:20Z",
-    "oswm:metadata_codebase_commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b"
+    "oswm:source_fetched_at": "2026-12-15T21:21:14Z",
+    "oswm:metadata_codebase_commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "9e165c4439663e87bc5b8c0382793c6f55bc456b84e72d8b60a2acb6f1eb24e3",
-      "oswm:byte_size": 393078,
+      "oswm:sha256": "eb038a09d0dc1e93a29deea1fb47243b712b95b65d95a4910c6ea91712225145",
+      "oswm:byte_size": 393357,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "7c6ffe78fef3d73018549bdd8f1d1f66c2a189f157b11b423cb765e1ad89b96b",
+      "oswm:sha256": "6a440d997ca4fcd3ede70ac5a94fa3ca577e3ccea84f75c924cca2a4e7a89e70",
       "oswm:byte_size": 5308
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/potential_footways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "42581dcb536c55b22af0b90848a8a23f2abfd7359896fdf01d62c61a179ef392",
+      "oswm:byte_size": 26997203,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

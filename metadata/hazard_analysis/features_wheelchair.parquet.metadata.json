@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-14T01:31:34+00:00",
+    "updated": "2026-12-16T13:49:41+00:00",
     "node_registry": {
-      "Data Fetching": "2026-10-13T20:55:20Z",
+      "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-14T01:22:39Z",
-      "Data Pre-Processing": "2026-12-14T01:22:57Z",
-      "Data Quality Tool": "2026-12-14T01:23:20Z",
-      "Completeness Analysis": "2026-12-13T23:54:52Z",
-      "Statistical Charts": "2026-12-14T01:23:30Z",
+      "Data Pre-Processing": "2026-12-16T13:42:07Z",
+      "Data Quality Tool": "2026-12-16T13:48:20Z",
+      "Completeness Analysis": "2026-12-16T13:49:15Z",
+      "Statistical Charts": "2026-12-16T13:49:41Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
       "Pipeline Success": "2026-12-14T00:12:09Z",
       "Wiki check for keys": "2026-12-14T01:31:34Z"
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-14T01:31:34+00:00",
+    "generated_at": "2026-12-16T13:49:41+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "commit_date": "2026-12-13T12:31:45-03:00"
+      "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "commit_date": "2026-12-16T10:06:26-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/milan/data/hazard_analysis/features_wheelchair.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 6638074,
+    "byte_size": 6679574,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "a69e5a3f547d82629f14e72d6fdda567f2d0c14a45e0a36de619d5ccbce2509e"
+      "value": "67d7acd075f8d143d3f32f0c701fb53bf4f441fd06c953fc5defd21bf8f97184"
     }
   },
   "links": [

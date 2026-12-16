@@ -23,11 +23,11 @@ osm_id,feat_type,key,value,commentary
 136292543,way,name,Valassina,most sidewalks don't have an actual name
 136292545,way,name,Maciachini M3,most sidewalks don't have an actual name
 136292546,way,name,Nizza,most sidewalks don't have an actual name
-136292570,way,name,Via Farini V.le Stelvio,most sidewalks don't have an actual name
+136292570,way,name,Via Farini - Viale Stelvio,most sidewalks don't have an actual name
 136292573,way,name,Via Farini - Viale Stelvio,most sidewalks don't have an actual name
 136293243,way,name,Bignami M5,most sidewalks don't have an actual name
 136293669,way,name,Via Pulci - Viale Sarca,most sidewalks don't have an actual name
-136294419,way,name,Parmenide,most sidewalks don't have an actual name
+136294419,way,name,Tremelloni,most sidewalks don't have an actual name
 136294420,way,name,Precotto M1,most sidewalks don't have an actual name
 136294443,way,name,Tremelloni-Anassagora,most sidewalks don't have an actual name
 136992459,way,name,Corso Colombo - Piazzale Cantore,most sidewalks don't have an actual name
@@ -249,7 +249,7 @@ osm_id,feat_type,key,value,commentary
 498384994,way,name,Arena,most sidewalks don't have an actual name
 498384997,way,name,Piazza Lega Lombarda,most sidewalks don't have an actual name
 498385011,way,name,Piazza Lega Lombarda,most sidewalks don't have an actual name
-498385014,way,name,V.le Montello,most sidewalks don't have an actual name
+498385014,way,name,Viale Montello,most sidewalks don't have an actual name
 498385018,way,name,Piazzale Baiamonti,most sidewalks don't have an actual name
 498520133,way,name,Via Lodovico il Moro - Cavalcavia Don Milani,most sidewalks don't have an actual name
 502595519,way,name,Domodossola FN M5,most sidewalks don't have an actual name
@@ -396,7 +396,7 @@ osm_id,feat_type,key,value,commentary
 1047820141,way,name,Viale Fulvio Testi - Via Pianell,most sidewalks don't have an actual name
 1047821150,way,name,Viale Fulvio Testi - Via Pianell,most sidewalks don't have an actual name
 1047824733,way,name,Bicocca M5,most sidewalks don't have an actual name
-1047830889,way,name,Parmenide,most sidewalks don't have an actual name
+1047830889,way,name,Tremelloni,most sidewalks don't have an actual name
 1047866753,way,name,Via Cenisio Via Induno,most sidewalks don't have an actual name
 1047866754,way,name,Via Cenisio Via Induno,most sidewalks don't have an actual name
 1049245409,way,name,Via Cadore - Corso Ventidue Marzo,most sidewalks don't have an actual name
@@ -410,12 +410,12 @@ osm_id,feat_type,key,value,commentary
 1049260854,way,name,"Viale Ungheria, 20",most sidewalks don't have an actual name
 1049260855,way,name,Viale Ungheria,most sidewalks don't have an actual name
 1049265062,way,name,Viale Fulvio Testi - Via La Farina,most sidewalks don't have an actual name
-1049613331,way,name,Via Farini Via Alserio,most sidewalks don't have an actual name
+1049613331,way,name,Via Farini - Via Alserio,most sidewalks don't have an actual name
 1049624495,way,name,Porta Genova M2,most sidewalks don't have an actual name
 1049624497,way,name,Porta Genova M2,most sidewalks don't have an actual name
 1049629193,way,name,Piazza Negrelli,most sidewalks don't have an actual name
 1049629195,way,name,Via L. il Moro Via Guintellino,most sidewalks don't have an actual name
-1049629196,way,name,Via L. il Moro Via Guintellino,most sidewalks don't have an actual name
+1049629196,way,name,Via Lodovico il Moro - Via Guintellino,most sidewalks don't have an actual name
 1049629201,way,name,Via Lodovico il Moro - Via Pestalozzi,most sidewalks don't have an actual name
 1050009402,way,name,V.le M.te Grappa Via Gioia,most sidewalks don't have an actual name
 1050028049,way,name,Stazione Garibaldi M2 M5,most sidewalks don't have an actual name
@@ -532,6 +532,7 @@ osm_id,feat_type,key,value,commentary
 1079979488,way,name,P.le Aquileia,most sidewalks don't have an actual name
 1079979891,way,name,Piazzale Aquileia,most sidewalks don't have an actual name
 1079983808,way,name,Corso Italia - Via Lusardi,most sidewalks don't have an actual name
+1079992854,way,name,Moscova M2,most sidewalks don't have an actual name
 1079994392,way,name,Via Moscova Via Solferino,most sidewalks don't have an actual name
 1079994965,way,name,Turati M3,most sidewalks don't have an actual name
 1079995404,way,name,Turati M3,most sidewalks don't have an actual name
@@ -586,6 +587,7 @@ osm_id,feat_type,key,value,commentary
 1080238411,way,name,Via Castel Morrone Via Modena,most sidewalks don't have an actual name
 1080251369,way,name,P.le Bacone,most sidewalks don't have an actual name
 1080252058,way,name,Via Piccinini - V.le Abruzzi,most sidewalks don't have an actual name
+1080252249,way,name,Piazzale Loreto Via Pergolesi,most sidewalks don't have an actual name
 1080270620,way,name,C.so Sempione Via Procaccini,most sidewalks don't have an actual name
 1080272175,way,name,Corso Sempione Via Procaccini,most sidewalks don't have an actual name
 1080275020,way,name,Piazza Gramsci,most sidewalks don't have an actual name
@@ -703,6 +705,7 @@ osm_id,feat_type,key,value,commentary
 1092354560,way,name,Via Beato Angelico - Via Aselli,most sidewalks don't have an actual name
 1092355014,way,name,Via B. Angelico - Via Aselli,most sidewalks don't have an actual name
 1092566729,way,name,Via B. Angelico Via Aselli,most sidewalks don't have an actual name
+1092583095,way,name,Via Mezzofanti (Stazione Forlanini M4),most sidewalks don't have an actual name
 1092587970,way,name,Dateo M4,most sidewalks don't have an actual name
 1092588976,way,name,Viale dei Mille Piazza Novelli,most sidewalks don't have an actual name
 1092590040,way,name,Viale dei Mille Piazza Novelli,most sidewalks don't have an actual name
@@ -725,7 +728,9 @@ osm_id,feat_type,key,value,commentary
 1092633869,way,name,Via Pacini Via Ponzi,most sidewalks don't have an actual name
 1092634347,way,name,Via Pacini Via Astolfo,most sidewalks don't have an actual name
 1092634348,way,name,Via Pacini Via Astolfo,most sidewalks don't have an actual name
+1092637588,way,name,Viale Abruzzi Viale Gran Sasso,most sidewalks don't have an actual name
 1092638629,way,name,Via Pecchio Viale Abruzzi,most sidewalks don't have an actual name
+1092639804,way,name,Piazza Aspromonte,most sidewalks don't have an actual name
 1092640010,way,name,Piazza Aspromonte,most sidewalks don't have an actual name
 1092640139,way,name,P.za Aspromonte,most sidewalks don't have an actual name
 1092641645,way,name,Viale Lombardia - Via Vallazze,most sidewalks don't have an actual name
@@ -752,6 +757,8 @@ osm_id,feat_type,key,value,commentary
 1092853725,way,name,Via Padova Via Pasteur,most sidewalks don't have an actual name
 1092855021,way,name,Via Padova Via Pasteur,most sidewalks don't have an actual name
 1092870784,way,name,Via Padova Via Predabissi,most sidewalks don't have an actual name
+1092873795,way,name,Via Padova Via Chavez,most sidewalks don't have an actual name
+1092880100,way,name,Via Leoncavallo Via Mancinelli,most sidewalks don't have an actual name
 1092883572,way,name,Piazzale Loreto Viale Monza M1 M2,most sidewalks don't have an actual name
 1092884645,way,name,Pasteur M1,most sidewalks don't have an actual name
 1092887511,way,name,Pasteur M1,most sidewalks don't have an actual name
@@ -823,6 +830,7 @@ osm_id,feat_type,key,value,commentary
 1116530250,way,name,Via Quaranta Via Gargano,most sidewalks don't have an actual name
 1116531716,way,name,Via Marco d'Agrate Via Cassano d'Adda,most sidewalks don't have an actual name
 1116566617,way,name,Largo Isarco,most sidewalks don't have an actual name
+1116566618,way,name,Via Polesine Piazzale Ferrara,most sidewalks don't have an actual name
 1116896478,way,name,Via Bonfadini - Via Del Liri,most sidewalks don't have an actual name
 1116896480,way,name,Via Bonfadini - Via Sordello,most sidewalks don't have an actual name
 1116896482,way,name,Via Bonfandini Via Sordello,most sidewalks don't have an actual name
@@ -919,6 +927,7 @@ osm_id,feat_type,key,value,commentary
 1190141138,way,name,Piazza Trento,most sidewalks don't have an actual name
 1190170198,way,name,viale Ortles via Calabiana,most sidewalks don't have an actual name
 1190170964,way,name,via Benaco via Vallarsa,most sidewalks don't have an actual name
+1190177380,way,name,Via Forze Armate - Viale Pisa,most sidewalks don't have an actual name
 1190178028,way,name,Via Primaticcio Viale Forze Armate,most sidewalks don't have an actual name
 1190554806,way,name,Esculapio,most sidewalks don't have an actual name
 1190555396,way,name,Via Litta Modigliani Via Salemi,most sidewalks don't have an actual name
@@ -965,6 +974,7 @@ osm_id,feat_type,key,value,commentary
 1205745667,way,name,Via Palmanova 221,most sidewalks don't have an actual name
 1205878817,way,name,Cimiano M2,most sidewalks don't have an actual name
 1205881063,way,name,Via Palmanova - Via Cesana,most sidewalks don't have an actual name
+1205883875,way,name,Cimiano M2,most sidewalks don't have an actual name
 1205885081,way,name,Via Riccardi V.le Don Orione,most sidewalks don't have an actual name
 1205885723,way,name,via Padova via de la salle,most sidewalks don't have an actual name
 1205885725,way,name,Via Padova Via de la salle,most sidewalks don't have an actual name
@@ -1003,6 +1013,7 @@ osm_id,feat_type,key,value,commentary
 1207200466,way,name,Piazza Abbiategrasso,most sidewalks don't have an actual name
 1207375706,way,name,Piazzale Cimitero Maggiore,most sidewalks don't have an actual name
 1207561451,way,name,Tremelloni-Tognazzi,most sidewalks don't have an actual name
+1207703392,way,name,V.le Sarca V.le Venosta,most sidewalks don't have an actual name
 1207712989,way,name,Viale Testi Via Santa Marcellina,most sidewalks don't have an actual name
 1207750481,way,name,V.le Sarca Via Pianell,most sidewalks don't have an actual name
 1207753650,way,name,Via Pianell Via Ugolini,most sidewalks don't have an actual name
@@ -1027,7 +1038,7 @@ osm_id,feat_type,key,value,commentary
 1209004928,way,name,V.le Suzzani - V.le Berbera,most sidewalks don't have an actual name
 1209005012,way,name,V.le Suzzani - V.le Berbera,most sidewalks don't have an actual name
 1209009148,way,name,VIA chiese Via Pirelli,most sidewalks don't have an actual name
-1209023783,way,name,V.le Sarca Via Fumagalli,most sidewalks don't have an actual name
+1209023783,way,name,Viale Sarca Via Fumagalli,most sidewalks don't have an actual name
 1209031526,way,name,Via Arganini Viale Suzzani,most sidewalks don't have an actual name
 1209032040,way,name,V.le Suzzani V.le Esperia,most sidewalks don't have an actual name
 1209033522,way,name,V.le Suzzani Via Da Bussero,most sidewalks don't have an actual name
@@ -1094,6 +1105,7 @@ osm_id,feat_type,key,value,commentary
 1212457951,way,name,via Manzù via Cascella,most sidewalks don't have an actual name
 1212462049,way,name,Porto di Mare M3,most sidewalks don't have an actual name
 1212504418,way,name,Largo Boccioni,most sidewalks don't have an actual name
+1212974472,way,name,Via da Seregno - Via pasta,most sidewalks don't have an actual name
 1212978152,way,name,Bruzzano FN,most sidewalks don't have an actual name
 1212980490,way,name,Bruzzano FM,most sidewalks don't have an actual name
 1212980680,way,name,Via Morlotti via Senigallia,most sidewalks don't have an actual name
@@ -1117,7 +1129,7 @@ osm_id,feat_type,key,value,commentary
 1217982296,way,name,Via Cinquecento via Ravenna,most sidewalks don't have an actual name
 1217987337,way,name,Via d'agrate piazza angilberto,most sidewalks don't have an actual name
 1218042654,way,name,Via Sesto San Giovanni via Porto Corsini,most sidewalks don't have an actual name
-1218042655,way,name,Via Sesto S.G.via Porto Corsini,most sidewalks don't have an actual name
+1218042655,way,name,Via Sesto San Giovanni - Via Porto Corsini,most sidewalks don't have an actual name
 1218514159,way,name,Stazione Lambrate M2,most sidewalks don't have an actual name
 1218516183,way,name,16510,most sidewalks don't have an actual name
 1218517501,way,name,Via Viotti Via Bassini,most sidewalks don't have an actual name
@@ -1127,7 +1139,7 @@ osm_id,feat_type,key,value,commentary
 1219963659,way,name,Arco della Pace,most sidewalks don't have an actual name
 1240719444,way,name,Viale Suzzani - via Pianell,most sidewalks don't have an actual name
 1240721035,way,name,Viale Suzzani - via Pianell,most sidewalks don't have an actual name
-1240721236,way,name,V.le Testi Via Pianell,most sidewalks don't have an actual name
+1240721236,way,name,Viale Fulvio Testi - Via Pianell,most sidewalks don't have an actual name
 1240721363,way,name,Viale Testi Via Pianell,most sidewalks don't have an actual name
 1240721530,way,name,Ca' Granda M5,most sidewalks don't have an actual name
 1240721645,way,name,V.le Sarca Via Rabolini,most sidewalks don't have an actual name
@@ -1136,7 +1148,7 @@ osm_id,feat_type,key,value,commentary
 1244856743,way,name,Via Antonini Via Lampedusa,most sidewalks don't have an actual name
 1246948383,way,name,Montenapoleone M3,most sidewalks don't have an actual name
 1262118488,way,name,Galleria Manzoni,most sidewalks don't have an actual name
-1331650739,way,name,Via Imbriani Via Scalvini,most sidewalks don't have an actual name
+1331650739,way,name,Via Imbriani - Via Scalvini,most sidewalks don't have an actual name
 1335062659,way,name,Via Felicita Morandi,most sidewalks don't have an actual name
 1335062660,way,name,Via Felicita Morandi,most sidewalks don't have an actual name
 1345260300,way,name,Piazza Sant'Ambrogio,most sidewalks don't have an actual name

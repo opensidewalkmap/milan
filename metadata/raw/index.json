@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-14T01:31:34+00:00",
+    "updated": "2026-12-16T13:49:41+00:00",
     "node_registry": {
-      "Data Fetching": "2026-10-13T20:55:20Z",
+      "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-14T01:22:39Z",
-      "Data Pre-Processing": "2026-12-14T01:22:57Z",
-      "Data Quality Tool": "2026-12-14T01:23:20Z",
-      "Completeness Analysis": "2026-12-13T23:54:52Z",
-      "Statistical Charts": "2026-12-14T01:23:30Z",
+      "Data Pre-Processing": "2026-12-16T13:42:07Z",
+      "Data Quality Tool": "2026-12-16T13:48:20Z",
+      "Completeness Analysis": "2026-12-16T13:49:15Z",
+      "Statistical Charts": "2026-12-16T13:49:41Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
       "Pipeline Success": "2026-12-14T00:12:09Z",
       "Wiki check for keys": "2026-12-14T01:31:34Z"
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-14T01:31:34+00:00",
+    "generated_at": "2026-12-16T13:49:41+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "commit_date": "2026-12-13T12:31:45-03:00"
+      "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "commit_date": "2026-12-16T10:06:26-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/raw/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1669741,
+      "byte_size": 1670355,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2a8fe1ad5ea8645fb8d5331629442db43686c78df597b037c45075c0dfec048e"
+        "value": "e90e7928cac6549c4a5543fa12860ac6525b252a41dde2dafa1b36c50f5d2822"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/raw/kerbs.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1243007,
+      "byte_size": 1243661,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f82e077378ad819701a7bc643de5677acff226134b3dc285a6692dacd5b1fb0b"
+        "value": "922fc3ad51075332c7d5f98d1920d193a0d088a2f6b62fb02aaf5d0763efa7cc"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/raw/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 2534355,
+      "byte_size": 2593070,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d551b2632f3b6c84d58656765058510a59dc3e77f037d0459ec6104b8d0c478b"
+        "value": "8928fc24b2a61fe709f916a98daeba694c10de84be6272b962f1aff2bde014bf"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/raw/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 2300377,
+      "byte_size": 2328902,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bcdaa9544803be4482ba057e1279094903c8c6d3f598ac68988b4502e53cc9f9"
+        "value": "6dafed63834d3ca1bc93cf4b73e90fc527e644b4c0ae4c5820048c6a1c7c8529"
       }
     }
   ],
