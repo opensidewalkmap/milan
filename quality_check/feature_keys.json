@@ -92,6 +92,7 @@
         "informal",
         "handrail",
         "ramp",
+        "tracktype",
         "embankment",
         "cutting",
         "area:highway",

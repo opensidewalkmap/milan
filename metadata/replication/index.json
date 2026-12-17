@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-16T14:05:24+00:00",
+    "updated": "2026-12-17T15:10:04+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-15T21:21:14Z",
+      "Data Fetching": "2026-12-16T21:21:18Z",
       "Versioning Data": "2026-12-14T01:22:39Z",
-      "Data Pre-Processing": "2026-12-16T13:42:07Z",
-      "Data Quality Tool": "2026-12-16T13:48:20Z",
-      "Completeness Analysis": "2026-12-16T13:49:15Z",
-      "Statistical Charts": "2026-12-16T13:49:41Z",
+      "Data Pre-Processing": "2026-12-17T15:04:46Z",
+      "Data Quality Tool": "2026-12-17T15:09:10Z",
+      "Completeness Analysis": "2026-12-17T15:09:50Z",
+      "Statistical Charts": "2026-12-17T15:10:04Z",
       "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-16T14:05:24Z",
+      "Pipeline Success": "2026-12-16T18:56:33Z",
       "Wiki check for keys": "2026-12-14T01:31:34Z"
     }
   },
@@ -65,7 +65,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T14:05:24+00:00",
+    "generated_at": "2026-12-17T15:10:04+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
@@ -81,10 +81,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/replication/city.osm.pbf.metadata.json",
       "media_type": "application/octet-stream",
       "format": "PBF",
-      "byte_size": 19320681,
+      "byte_size": 19324652,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8456a69c8dfb62cc084cefec936797ae80212183125d4fb43d0b98ed3970055d"
+        "value": "81fa5f122e6fce5fe92312e8ec15e16aca311dc64dc5579d4faafa2b008c44bf"
       }
     },
     {

@@ -2067,6 +2067,9 @@
             "yes",
             "no"
         ],
+        "tracktype": [
+            "grade1"
+        ],
         "embankment": [
             "yes"
         ],

@@ -38,7 +38,7 @@
     45.5337646
   ],
   "properties": {
-    "datetime": "2026-12-16T13:42:07Z",
+    "datetime": "2026-12-17T15:04:46Z",
     "title": "Milan — Crossings",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/crossings.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 17723,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-15T21:21:14Z",
+    "oswm:source_fetched_at": "2026-12-16T21:21:18Z",
     "oswm:metadata_codebase_commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "2f240d4f7dcbf1a06eed387eddea39b21f8beb96404de555320affad4b3103ac",
-      "oswm:byte_size": 1636663,
+      "oswm:sha256": "ddb47e0362aa310ccaa49d62d41483a032608738b07ab7618d9eb512ab3bd635",
+      "oswm:byte_size": 1637029,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "98c2bb1629172b0caab6437fea6809ed9d83d0cf067417a8199e311c254c14ba",
+      "oswm:sha256": "ed9966e746fcd949068bb6e0aeb93abab762c9544667439621e757d86d7d44fa",
       "oswm:byte_size": 5117
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "9a87dfea1c1e370836212ba9274d72bc6cd2e6e1b812ca180a391c483812e874",
-      "oswm:byte_size": 26024082,
+      "oswm:sha256": "50ccc9debe23fbd7972822e6f6dbe18344f2f651b090c7dd368093775db217b5",
+      "oswm:byte_size": 26028450,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
