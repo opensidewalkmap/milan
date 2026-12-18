@@ -6,14 +6,14 @@
     "stairs": 2257
   },
   "feature_count": 60195,
-  "generated_at": "2026-12-17T15:15:08.190815+00:00",
+  "generated_at": "2026-12-18T15:28:25.980024+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
         "barrier_steps": 1970,
         "crossing_tactile_no": 11327,
         "downhill_5_to_8_33": 4399,
-        "downhill_8_33_to_12_5": 3055,
+        "downhill_8_33_to_12_5": 3056,
         "downhill_over_12_5": 3900,
         "flush_without_tactile": 4716,
         "lowered_without_tactile": 10199,
@@ -22,15 +22,15 @@
         "surface_ground_earth_dirt": 480
       },
       "severity_counts": {
-        "0": 30211,
+        "0": 30210,
         "1": 4980,
-        "2": 5693,
+        "2": 5694,
         "3": 14595,
         "4": 4716
       },
       "status_counts": {
-        "hazard_detected": 29984,
-        "insufficient_data": 27239,
+        "hazard_detected": 29985,
+        "insufficient_data": 27238,
         "no_detected_hazard": 2972
       }
     },
@@ -38,25 +38,25 @@
       "most_common_decisive_rules": {
         "barrier_steps": 1970,
         "downhill_5_to_8_33": 3160,
-        "downhill_8_33_to_12_5": 2502,
-        "downhill_over_12_5": 2526,
+        "downhill_8_33_to_12_5": 2504,
+        "downhill_over_12_5": 2525,
         "flush_without_tactile": 2989,
         "kerb_raised": 1768,
         "surface_cobble_sett": 835,
-        "uphill_5_to_8_33": 3298,
-        "uphill_8_33_to_12_5": 2374,
+        "uphill_5_to_8_33": 3299,
+        "uphill_8_33_to_12_5": 2373,
         "uphill_over_12_5": 2500
       },
       "severity_counts": {
-        "0": 35582,
+        "0": 35581,
         "1": 3614,
-        "2": 7758,
-        "3": 8210,
-        "4": 5031
+        "2": 7759,
+        "3": 8211,
+        "4": 5030
       },
       "status_counts": {
-        "hazard_detected": 24613,
-        "insufficient_data": 27316,
+        "hazard_detected": 24614,
+        "insufficient_data": 27315,
         "no_detected_hazard": 8266
       }
     },
@@ -64,25 +64,25 @@
       "most_common_decisive_rules": {
         "barrier_steps": 1725,
         "downhill_5_to_8_33": 3474,
-        "downhill_8_33_to_12_5": 2502,
-        "downhill_over_12_5": 2526,
+        "downhill_8_33_to_12_5": 2504,
+        "downhill_over_12_5": 2525,
         "kerb_raised": 1564,
         "surface_cobble_sett": 908,
         "surface_ground_earth_dirt": 486,
-        "uphill_5_to_8_33": 3584,
-        "uphill_8_33_to_12_5": 2374,
+        "uphill_5_to_8_33": 3585,
+        "uphill_8_33_to_12_5": 2373,
         "uphill_over_12_5": 2500
       },
       "severity_counts": {
-        "0": 39196,
-        "1": 11047,
-        "2": 4921,
-        "3": 5031,
+        "0": 39195,
+        "1": 11048,
+        "2": 4922,
+        "3": 5030,
         "4": 0
       },
       "status_counts": {
-        "hazard_detected": 20999,
-        "insufficient_data": 28210,
+        "hazard_detected": 21000,
+        "insufficient_data": 28209,
         "no_detected_hazard": 10986
       }
     },
@@ -90,25 +90,25 @@
       "most_common_decisive_rules": {
         "barrier_steps": 2257,
         "downhill_5_to_8_33": 3037,
-        "downhill_8_33_to_12_5": 2245,
+        "downhill_8_33_to_12_5": 2247,
         "kerb_raised": 1984,
         "surface_cobble_sett": 977,
         "surface_compacted_fine_gravel": 722,
         "surface_ground_earth_dirt": 507,
-        "uphill_5_to_8_33": 3188,
-        "uphill_8_33_to_12_5": 2181,
-        "uphill_over_12_5": 4732
+        "uphill_5_to_8_33": 3189,
+        "uphill_8_33_to_12_5": 2180,
+        "uphill_over_12_5": 4731
       },
       "severity_counts": {
-        "0": 38532,
+        "0": 38531,
         "1": 0,
-        "2": 6918,
-        "3": 5929,
-        "4": 8816
+        "2": 6919,
+        "3": 5930,
+        "4": 8815
       },
       "status_counts": {
-        "hazard_detected": 21663,
-        "insufficient_data": 27655,
+        "hazard_detected": 21664,
+        "insufficient_data": 27654,
         "no_detected_hazard": 10877
       }
     }
