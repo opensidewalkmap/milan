@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Milan",
-    "generated_at": "2026-12-18T15:19:13.758524+00:00",
+    "generated_at": "2026-12-19T14:10:57.998485+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -709,23 +709,23 @@
             "unknown": 721,
             "unknownPercent": 0.74,
             "invalid": 0,
-            "min": 0.013689,
-            "max": 22.35729,
-            "mean": 3.147855,
-            "median": 3.460643,
+            "min": 0.016427,
+            "max": 22.360027,
+            "mean": 3.150593,
+            "median": 3.463381,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 34813,
+                    "count": 34798,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25759,
+                    "count": 25773,
                     "color": "#35b779"
                 },
                 {
@@ -739,21 +739,21 @@
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 1456,
+                    "count": 1457,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 848,
+                    "count": 844,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 1724,
+                    "count": 1728,
                     "color": "#440154"
                 }
             ],

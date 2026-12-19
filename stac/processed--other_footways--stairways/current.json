@@ -38,7 +38,7 @@
     45.5337184
   ],
   "properties": {
-    "datetime": "2026-12-18T15:14:02Z",
+    "datetime": "2026-12-19T14:06:44Z",
     "title": "Milan — Stairways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/stairways.parquet.",
     "oswm:state": "current",
@@ -47,8 +47,8 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 2257,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-17T21:20:51Z",
-    "oswm:metadata_codebase_commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0"
+    "oswm:source_fetched_at": "2026-12-18T21:21:19Z",
+    "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "b7352d2365ce819f918c143033bcb0c16ef10070f9c0d16074514235d614d9b0",
-      "oswm:byte_size": 342699,
+      "oswm:sha256": "fc82fc5391d2be1fb7d44c58490bfab18934a6bd5d6337b315f03929c7ddd96f",
+      "oswm:byte_size": 343247,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "46bb41000921ce450d0146cf57e693867c9547441cfdba08ae2103e925190cad",
+      "oswm:sha256": "c88f974828f33c5ffb726d6fbc46ac8c2f504eb4a7ef1febba88abb6dfc50e2d",
       "oswm:byte_size": 5236
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "23cef6ab8d58ffccb978e39161b114d2c88cae1c30732b4f1fce6c0e3c2bfa8c",
-      "oswm:byte_size": 12224907,
+      "oswm:sha256": "d5eb9e77a35bea2d8ed69f9a098e36691576033c6a1062f437f658871fa08ff2",
+      "oswm:byte_size": 12225729,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
