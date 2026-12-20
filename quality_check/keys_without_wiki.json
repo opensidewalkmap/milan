@@ -13,6 +13,7 @@
         "surface:details",
         "platform",
         "traffic_signal:arrow",
+        "source:cycleway:width",
         "arcade:right",
         "check_date:smoothness",
         "colonnade:left",
@@ -35,9 +36,6 @@
         "traffic_signals:button_operated",
         "razed:highway",
         "closed:highway",
-        "cycleway:crossing:markings",
-        "footway:crossing:markings",
-        "raised",
         "demolished:highway"
     ],
     "kerbs": [
@@ -100,6 +98,7 @@
         "motorcycle:backward",
         "taxi:backward",
         "tram:backward",
+        "parking:both:authentication:ticket",
         "traffic_signals:button_operated",
         "comment:2",
         "comment:2:en",
@@ -112,12 +111,10 @@
         "colonnade:right",
         "parking:lane:both:parallel",
         "was:highway",
-        "disused:bicycle",
-        "disused:foot",
         "lanes:bicycle:backward",
-        "cycleway:crossing:markings",
-        "footway:crossing:markings",
         "check_date:platform_lift",
-        "access_aisle"
+        "access_aisle",
+        "disused:bicycle",
+        "disused:foot"
     ]
 }

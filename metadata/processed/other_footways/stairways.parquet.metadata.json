@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T14:34:49+00:00",
+    "updated": "2026-12-20T15:38:46+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-19T21:20:56Z",
-      "Versioning Data": "2026-12-14T01:22:39Z",
-      "Data Pre-Processing": "2026-12-20T14:29:13Z",
-      "Data Quality Tool": "2026-12-20T14:33:47Z",
+      "Versioning Data": "2026-12-20T15:30:00Z",
+      "Data Pre-Processing": "2026-12-20T15:30:14Z",
+      "Data Quality Tool": "2026-12-20T15:30:29Z",
       "Completeness Analysis": "2026-12-20T14:34:32Z",
-      "Statistical Charts": "2026-12-20T14:34:49Z",
+      "Statistical Charts": "2026-12-20T15:30:37Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-19T14:26:37Z",
-      "Wiki check for keys": "2026-12-14T01:31:34Z"
+      "Pipeline Success": "2026-12-20T14:49:02Z",
+      "Wiki check for keys": "2026-12-20T15:38:46Z"
     }
   },
   "lineage": {
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:34:49+00:00",
+    "generated_at": "2026-12-20T15:38:46+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/milan/data/processed/other_footways/stairways.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 343651,
+    "byte_size": 344091,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "57bf2a2467af4e5fba13f45e44e2f7d173cd66e98ca4425779b15b625595108a"
+      "value": "a96e998cf9a0f7993e0e296c7a64d5e7e945a81091d6fe3f5f5147da024dfda6"
     }
   },
   "links": [
