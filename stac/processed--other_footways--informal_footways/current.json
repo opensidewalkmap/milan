@@ -38,7 +38,7 @@
     45.5360893
   ],
   "properties": {
-    "datetime": "2026-12-19T14:06:44Z",
+    "datetime": "2026-12-20T14:29:13Z",
     "title": "Milan — Informal Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/informal_footways.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 800,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-18T21:21:19Z",
+    "oswm:source_fetched_at": "2026-12-19T21:20:56Z",
     "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "6ddb07f4f611fc73a69420a8fb9f639e8461b6e341565163fc05f1303b5a3f70",
-      "oswm:byte_size": 309411,
+      "oswm:sha256": "b578e84744e905cbe98d7ba37d0a4da3b5dd0f23b16f90c9098ff5bcb015b6fe",
+      "oswm:byte_size": 310221,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "7f25a9131918f9a86c9d10b9f93db1939125c3d87f6abc2b66c46a7657c2c6b4",
+      "oswm:sha256": "1b8cb8897f2c8e6cf6093012f2ff6728cdc062dda5639e7ee03800c952f99eb3",
       "oswm:byte_size": 5300
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "6396323f3f5893048b15673054c7a93af39008062d4cd829dbaca4fc796028c1",
-      "oswm:byte_size": 13455989,
+      "oswm:sha256": "dce1a504a7a167f6bf0f1c3e6e833269ab5d52412c09e0791a8d13a451feca56",
+      "oswm:byte_size": 13533183,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }

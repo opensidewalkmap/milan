@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T14:12:20+00:00",
+    "updated": "2026-12-20T14:34:49+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
+      "Data Fetching": "2026-12-19T21:20:56Z",
       "Versioning Data": "2026-12-14T01:22:39Z",
-      "Data Pre-Processing": "2026-12-19T14:06:44Z",
-      "Data Quality Tool": "2026-12-19T14:11:18Z",
-      "Completeness Analysis": "2026-12-19T14:12:03Z",
-      "Statistical Charts": "2026-12-19T14:12:20Z",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-18T15:38:18Z",
+      "Data Pre-Processing": "2026-12-20T14:29:13Z",
+      "Data Quality Tool": "2026-12-20T14:33:47Z",
+      "Completeness Analysis": "2026-12-20T14:34:32Z",
+      "Statistical Charts": "2026-12-20T14:34:49Z",
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-19T14:26:37Z",
       "Wiki check for keys": "2026-12-14T01:31:34Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T14:12:20+00:00",
+    "generated_at": "2026-12-20T14:34:49+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 309411,
+      "byte_size": 310221,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "6ddb07f4f611fc73a69420a8fb9f639e8461b6e341565163fc05f1303b5a3f70"
+        "value": "b578e84744e905cbe98d7ba37d0a4da3b5dd0f23b16f90c9098ff5bcb015b6fe"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1701693,
+      "byte_size": 1703980,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "23356e141fca542f5c4d115455322cb7fbd19b3179a340d94b11f5849269400a"
+        "value": "b71a0ee2fde13009d35fc0d112c9acb41372c6f19ee5e2ac6b4536eb88ac211b"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 723728,
+      "byte_size": 724012,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1a6e358cb0a98596ec97605356b897464acc944f77a259334039d9ed650b3e97"
+        "value": "05426f9bbbfe372ffda171135d7aa9636f65b6ded014467a14c2a6e97e2c1897"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 393358,
+      "byte_size": 393925,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "85ee4f7ae9857adfafc8e3fd1f8b018f3c692c01a9e68a729ec028db46017594"
+        "value": "8349f9b460e3555af3ba075f12f5b1089ddf97e9bd570f8ebc650642a9ca0359"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 343247,
+      "byte_size": 343651,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fc82fc5391d2be1fb7d44c58490bfab18934a6bd5d6337b315f03929c7ddd96f"
+        "value": "57bf2a2467af4e5fba13f45e44e2f7d173cd66e98ca4425779b15b625595108a"
       }
     }
   ],

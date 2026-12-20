@@ -7064,8 +7064,7 @@
         "parking:lane:left": [
             "parallel",
             "diagonal",
-            "no_parking",
-            "separate"
+            "no_parking"
         ],
         "parking:lane:right": [
             "no",
@@ -7157,7 +7156,8 @@
         "parking:left": [
             "no",
             "street_side",
-            "yes"
+            "yes",
+            "separate"
         ],
         "parking:right": [
             "lane",
@@ -7501,12 +7501,8 @@
         "tram:backward": [
             "yes"
         ],
-        "parking:condition:both": [
-            "ticket",
-            "free",
-            "no_parking",
-            "residents",
-            "private"
+        "parking:both:authentication:ticket": [
+            "yes"
         ],
         "handrail:center": [
             "yes",
@@ -7589,6 +7585,12 @@
             "private",
             "ticket",
             "no_parking"
+        ],
+        "parking:condition:both": [
+            "free",
+            "no_parking",
+            "residents",
+            "private"
         ],
         "parking:condition:right:time_interval": [
             "Mo-Fr 08:00-19:00"
