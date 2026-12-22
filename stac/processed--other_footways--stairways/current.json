@@ -38,7 +38,7 @@
     45.5337184
   ],
   "properties": {
-    "datetime": "2026-12-20T15:30:14Z",
+    "datetime": "2026-12-22T15:53:09Z",
     "title": "Milan — Stairways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/stairways.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 2257,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-19T21:20:56Z",
+    "oswm:source_fetched_at": "2026-12-21T21:22:51Z",
     "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "a96e998cf9a0f7993e0e296c7a64d5e7e945a81091d6fe3f5f5147da024dfda6",
-      "oswm:byte_size": 344091,
+      "oswm:sha256": "5ccf6e81cedf7f3054d25222d21806393c95796fdd0685c1408ae8d1da98841e",
+      "oswm:byte_size": 343665,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "4944f2ecbaec995a890a7e8fb999ecf84212926f4ea6984eaa23c7b67996793f",
+      "oswm:sha256": "1fb9b8ec902a54a2e1f466e228e0b9d31df2f1833e1a95ffcc74ab3c5f214c66",
       "oswm:byte_size": 5236
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/stairways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "3652e8fdebdbc4767d177f35ac16bb273700b7a179eb7eb545f5c82687033dd1",
+      "oswm:byte_size": 12295441,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

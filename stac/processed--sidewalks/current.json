@@ -38,16 +38,16 @@
     45.535396
   ],
   "properties": {
-    "datetime": "2026-12-20T15:30:14Z",
+    "datetime": "2026-12-22T15:53:09Z",
     "title": "Milan — Sidewalks",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/sidewalks.parquet.",
     "oswm:state": "current",
     "oswm:product": "processed--sidewalks",
     "oswm:datetime_semantics": "product-generation",
     "oswm:footprint": "WGS84 envelope of published feature geometries",
-    "oswm:feature_count": 21964,
+    "oswm:feature_count": 21965,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-19T21:20:56Z",
+    "oswm:source_fetched_at": "2026-12-21T21:22:51Z",
     "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "84dfc259e66cf297076e88e5d15701acb86710c62257ddf7c5c4e16fd26607fd",
-      "oswm:byte_size": 2302278,
+      "oswm:sha256": "d2a39048c65ca97e551398f95579f919b43ff9c6defa6a978ad2a3465c02e3fb",
+      "oswm:byte_size": 2302433,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "77ef13c762f31c849fbd60e2d318180736a3a459f85ffa85e9f4712e834660ae",
+      "oswm:sha256": "b5b1adf9a8898e1240f751b01288815df1d55e68ef321b8f224cd6b1284db41c",
       "oswm:byte_size": 5117
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/sidewalks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "982bb78092d0dcf066f45fb142353c21a32d97eae80e3a3d54e0cc2f6f23071e",
+      "oswm:byte_size": 66277645,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

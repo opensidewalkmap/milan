@@ -38,7 +38,7 @@
     45.5349237
   ],
   "properties": {
-    "datetime": "2026-12-20T15:30:14Z",
+    "datetime": "2026-12-22T15:53:09Z",
     "title": "Milan — Potential Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/potential_footways.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 1295,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-19T21:20:56Z",
+    "oswm:source_fetched_at": "2026-12-21T21:22:51Z",
     "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "e72f11c6115662e6d5a3d3fc3541be9fd9d1f739ee2d6b51badf8b702d2e4277",
-      "oswm:byte_size": 394179,
+      "oswm:sha256": "1cd1123768589627d720ce6ad2a738a8dbd80a6f3968024c73f38ca4fe874d13",
+      "oswm:byte_size": 393616,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "a0727ca72f5768eab11bcd32a4e76d0a4b1b29790cf245cd2f87d55065158581",
+      "oswm:sha256": "e5539c64aa87633abb21d449407622b538bd430fedf51706751f23f48b8b3873",
       "oswm:byte_size": 5308
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/potential_footways.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "a803349f73ebc39015fed4df3704a2663877d4fefba6d1972c5b8abe44dacad9",
+      "oswm:byte_size": 27157353,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",

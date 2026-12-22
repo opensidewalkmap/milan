@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T15:38:46+00:00",
+    "updated": "2026-12-22T16:00:16+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-21T21:22:51Z",
       "Versioning Data": "2026-12-20T15:30:00Z",
-      "Data Pre-Processing": "2026-12-20T15:30:14Z",
-      "Data Quality Tool": "2026-12-20T15:30:29Z",
-      "Completeness Analysis": "2026-12-20T14:34:32Z",
-      "Statistical Charts": "2026-12-20T15:30:37Z",
+      "Data Pre-Processing": "2026-12-22T15:53:09Z",
+      "Data Quality Tool": "2026-12-22T15:58:59Z",
+      "Completeness Analysis": "2026-12-22T15:59:59Z",
+      "Statistical Charts": "2026-12-22T16:00:16Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T14:49:02Z",
       "Wiki check for keys": "2026-12-20T15:38:46Z"
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T15:38:46+00:00",
+    "generated_at": "2026-12-22T16:00:16+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 310197,
+      "byte_size": 310221,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "718011659b7a6634cda4213ab1aec2f29099951edcfc65183c4b24489264579b"
+        "value": "047c110318ae4cf1c78b9e145162f7ef30df882d877feee711d95dcf27713b7e"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1703325,
+      "byte_size": 1702732,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bdf4e8ff091146b3f07493206b0bb1382305759a06f0a2754dbe10fec8d64ea6"
+        "value": "c450fe0a8b6044253a52bd3ddf1bf277b7bdba70121be563190740d3734f76cd"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 724510,
+      "byte_size": 724882,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "43204d05de765306b642beed0c36aac8d1bbb37f54c9ac58485bed6005aac2e8"
+        "value": "00ac2560b76d16bf7e2574b28cc33f4dd0b6b166e61f1d8fd66e96fec1091bbf"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 394179,
+      "byte_size": 393616,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e72f11c6115662e6d5a3d3fc3541be9fd9d1f739ee2d6b51badf8b702d2e4277"
+        "value": "1cd1123768589627d720ce6ad2a738a8dbd80a6f3968024c73f38ca4fe874d13"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 344091,
+      "byte_size": 343665,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a96e998cf9a0f7993e0e296c7a64d5e7e945a81091d6fe3f5f5147da024dfda6"
+        "value": "5ccf6e81cedf7f3054d25222d21806393c95796fdd0685c1408ae8d1da98841e"
       }
     }
   ],
