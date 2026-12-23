@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-22T16:00:16+00:00",
+    "updated": "2026-12-23T15:52:36+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-21T21:22:51Z",
+      "Data Fetching": "2026-12-22T21:21:12Z",
       "Versioning Data": "2026-12-20T15:30:00Z",
-      "Data Pre-Processing": "2026-12-22T15:53:09Z",
-      "Data Quality Tool": "2026-12-22T15:58:59Z",
-      "Completeness Analysis": "2026-12-22T15:59:59Z",
-      "Statistical Charts": "2026-12-22T16:00:16Z",
+      "Data Pre-Processing": "2026-12-23T15:48:11Z",
+      "Data Quality Tool": "2026-12-23T15:51:41Z",
+      "Completeness Analysis": "2026-12-23T15:52:20Z",
+      "Statistical Charts": "2026-12-23T15:52:36Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-20T14:49:02Z",
+      "Pipeline Success": "2026-12-22T16:17:50Z",
       "Wiki check for keys": "2026-12-20T15:38:46Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-22T16:00:16+00:00",
+    "generated_at": "2026-12-23T15:52:36+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/data_quality/improper_geoms/kerbs_improper_geoms.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 71216,
+      "byte_size": 71218,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0c3ffb59f1553f7ee6f21cd6145c4cbedae9ad5d8f1d2627ce39f2567d300f16"
+        "value": "ad45c4fcf5adf2028daa444a5c0262f5c749582141a611fe41e94eb6aefe21c2"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/data_quality/improper_geoms/sidewalks_improper_geoms.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 20903,
+      "byte_size": 20902,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d46cd696efeab079a42260e4d5b328de0b1a80b64e6df7e6b4c8f4d580083e21"
+        "value": "87ef8e41ec45c97f20e513e9487bc257f905f122294c562938b187714bd8ec8e"
       }
     }
   ],
