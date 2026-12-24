@@ -38,16 +38,16 @@
     45.5304789
   ],
   "properties": {
-    "datetime": "2026-12-23T15:48:11Z",
+    "datetime": "2026-12-24T15:43:01Z",
     "title": "Milan — Pedestrian Areas",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/pedestrian_areas.parquet.",
     "oswm:state": "current",
     "oswm:product": "processed--other_footways--pedestrian_areas",
     "oswm:datetime_semantics": "product-generation",
     "oswm:footprint": "WGS84 envelope of published feature geometries",
-    "oswm:feature_count": 939,
+    "oswm:feature_count": 940,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-22T21:21:12Z",
+    "oswm:source_fetched_at": "2026-12-23T21:21:27Z",
     "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "1c97a92305f5572166da6a4d67a598bf3d10ddf7e22d2cf8ea90f57d8848dc76",
-      "oswm:byte_size": 724617,
+      "oswm:sha256": "6f034ec78cfd2055dadfd9cf972942b83c49b8810bb8a91fd89624294649dd6b",
+      "oswm:byte_size": 726422,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "1fce37c17b0f330915de062f7c5913ecca5ea796cfeb8b540e0718766a1356d6",
+      "oswm:sha256": "020d454df810a6c57e941da8c0785c4392b32012d60a97a041b473fdaf40312e",
       "oswm:byte_size": 5292
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "5f9a6ea7fa47561205dc8d91b7b070db28bc676d257092670ff61be7523cc8da",
-      "oswm:byte_size": 20935186,
+      "oswm:sha256": "b3bd40baca63e2f81ea012273d071ccc90417bf0cfd5b7aef18a41870f0a86fd",
+      "oswm:byte_size": 20966226,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
