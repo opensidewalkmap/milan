@@ -38,7 +38,7 @@
     45.5337646
   ],
   "properties": {
-    "datetime": "2026-12-24T15:43:01Z",
+    "datetime": "2026-12-25T15:44:13Z",
     "title": "Milan — Crossings",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/crossings.parquet.",
     "oswm:state": "current",
@@ -47,8 +47,8 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 17728,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-23T21:21:27Z",
-    "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
+    "oswm:source_fetched_at": "2026-12-24T21:21:14Z",
+    "oswm:metadata_codebase_commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "b6306029f2055aa939404f222d7353dd93504d86314cffd8a009c7fdcee235ee",
-      "oswm:byte_size": 1636076,
+      "oswm:sha256": "a1ec0667e99bcc6d1a8435a6f5387fe3d4e37c320ae273f0b02587ef5b50b421",
+      "oswm:byte_size": 1635684,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "cd2a63a1e8a48324b875e4c9fe510c2ad491edead9e51de62925d8f0267f2f70",
+      "oswm:sha256": "78f052aa7d6dff03a03c3996dbc0c34b57d95bf97bc4b64bcedcb93760d2547c",
       "oswm:byte_size": 5117
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "acfd3b96e95b8d6e68b60a6983a12dad7ebce0e89fe2db9af190f6b0ceec3a9a",
-      "oswm:byte_size": 26033112,
+      "oswm:sha256": "46d72e65fa5f8b3a593cdcee731d16d951b23ccf5b6d0fbb07acdda36eb6ac0c",
+      "oswm:byte_size": 26036579,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }

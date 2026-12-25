@@ -38,17 +38,17 @@
     45.535396
   ],
   "properties": {
-    "datetime": "2026-12-24T15:43:01Z",
+    "datetime": "2026-12-25T15:44:13Z",
     "title": "Milan — Sidewalks",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/sidewalks.parquet.",
     "oswm:state": "current",
     "oswm:product": "processed--sidewalks",
     "oswm:datetime_semantics": "product-generation",
     "oswm:footprint": "WGS84 envelope of published feature geometries",
-    "oswm:feature_count": 21966,
+    "oswm:feature_count": 21967,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-23T21:21:27Z",
-    "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
+    "oswm:source_fetched_at": "2026-12-24T21:21:14Z",
+    "oswm:metadata_codebase_commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "749bb21f72c71f7c4b465d0f510c45714bfc46dabb246ba7e5828b57c92f566a",
-      "oswm:byte_size": 2292718,
+      "oswm:sha256": "afa12db36942b6c3e2172626f642b71ffd8bc8549ac7377bc41520194e4d9c06",
+      "oswm:byte_size": 2292210,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "5289a5759b838e8ff264a93faea2c700424fe66b00aa7958c359f0f4f7a1fb4b",
+      "oswm:sha256": "301ec19a601b4cb5cca76451196ed28be96ff7e95cf57c3f98ffd0b5c35f4a8d",
       "oswm:byte_size": 5117
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "7964a7b66bd180bac239768740da6dee19a91910d6c1deda0310bc2da0d53215",
-      "oswm:byte_size": 66267046,
+      "oswm:sha256": "d99c214438a8934b8f492bfde21c40141ed80eeb7602e94f6f9d69ac06524bdf",
+      "oswm:byte_size": 66275289,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }

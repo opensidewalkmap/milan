@@ -38,7 +38,7 @@
     45.5349237
   ],
   "properties": {
-    "datetime": "2026-12-24T15:43:01Z",
+    "datetime": "2026-12-25T15:44:13Z",
     "title": "Milan — Potential Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/potential_footways.parquet.",
     "oswm:state": "current",
@@ -47,8 +47,8 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 1295,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-23T21:21:27Z",
-    "oswm:metadata_codebase_commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc"
+    "oswm:source_fetched_at": "2026-12-24T21:21:14Z",
+    "oswm:metadata_codebase_commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769"
   },
   "assets": {
     "data": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "28a8fa087969fc4b573dd6b01095ec745bda2f3b9096996e22c1e42341fc1fc6",
-      "oswm:byte_size": 393649,
+      "oswm:sha256": "ac9d4e39c79135430111452e328a1b9cccbb93751cbe4b7dca4e4911844147fa",
+      "oswm:byte_size": 393584,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "bad8286c2c0e22af2ac2e1f19afe51aea5d695a92d6466df2f245b388dadd875",
+      "oswm:sha256": "6ef02340a1462c8053986593a1f2dafe3e4cf89ec4ee3e46a090863ca955756b",
       "oswm:byte_size": 5308
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "adea83f1ea12c61b0d63bde9fd77e53f2454c6613e4a5bd7fc7e550e03c324e9",
-      "oswm:byte_size": 27157854,
+      "oswm:sha256": "480759cbee174c4a3477c2de8116dc96adcce824d8262046159b0aeca037a479",
+      "oswm:byte_size": 27156744,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
