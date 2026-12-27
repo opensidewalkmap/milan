@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/milan/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-26T15:05:25+00:00",
+    "updated": "2026-12-27T15:33:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-25T21:21:35Z",
+      "Data Fetching": "2026-12-26T21:21:21Z",
       "Versioning Data": "2026-12-20T15:30:00Z",
-      "Data Pre-Processing": "2026-12-26T14:58:10Z",
-      "Data Quality Tool": "2026-12-26T15:04:06Z",
-      "Completeness Analysis": "2026-12-26T15:05:06Z",
-      "Statistical Charts": "2026-12-26T15:05:25Z",
-      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "Pipeline Success": "2026-12-25T16:09:02Z",
+      "Data Pre-Processing": "2026-12-27T15:27:54Z",
+      "Data Quality Tool": "2026-12-27T15:32:30Z",
+      "Completeness Analysis": "2026-12-27T15:33:17Z",
+      "Statistical Charts": "2026-12-27T15:33:35Z",
+      "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "Pipeline Success": "2026-12-26T15:24:16Z",
       "Wiki check for keys": "2026-12-20T15:38:46Z"
     }
   },
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-26T15:05:25+00:00",
+    "generated_at": "2026-12-27T15:33:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -117,10 +117,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/crossings.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 26031742,
+      "byte_size": 26031083,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b5737c7a34db20ab5e4c3e22f0a2e4afefdf006f9a842e505dff50ace19e3e51"
+        "value": "b9e8b8628a6f99de0c2cc06823fe18768d6b75f47cc8fcbfd619a2ed2bed14b3"
       }
     },
     {
@@ -129,10 +129,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/informal_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 13535257,
+      "byte_size": 13535798,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8b3819dfe7b0d87cd011bd0d157d444aad0ce38d682cdcdad5360a58e48715ae"
+        "value": "6c4e3d6c326ca109c83b9d48b6b419aa594aee29be7c6a975cdb0ab99c4ff9de"
       }
     },
     {
@@ -141,10 +141,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/kerbs.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 22837872,
+      "byte_size": 22834785,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "500fb25b73da4db35e87cf24fd5c2a8268807e94a751b31f7c7cd5ed2e18d75e"
+        "value": "d195b08a9449b2b3bae400d5c9b27d2149f235d7667d9d200b59c82277746cd6"
       }
     },
     {
@@ -153,10 +153,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/main_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 89632987,
+      "byte_size": 89654072,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d88e9d5365d7521a0801e83ab9490265ed750f609facecf968d11172242079c8"
+        "value": "99610fed6c910cf306342965480813e662407439654c5e00193d24e0cf6b73f3"
       }
     },
     {
@@ -165,10 +165,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/pedestrian_areas.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 20981696,
+      "byte_size": 21014300,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ee95a4f2c70ff9c8bc0637f1ced3d5ca5ab05f7b5fbb43e9d1d369816beebe77"
+        "value": "b953c0bd9bebfce1d680690e5657146e830138c56933680296c9dc68c04cbb61"
       }
     },
     {
@@ -177,10 +177,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/potential_footways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 27157268,
+      "byte_size": 27157997,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d3c14956681b8728d1e678c7cfcdd757cc47db11855389c200cfad2410c3fdbb"
+        "value": "7c40fa4e3e1a6cf24b6b47fba6c20e5fffc4e1392524c20e305f33e6ac7f9457"
       }
     },
     {
@@ -189,10 +189,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/sidewalks.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 66272495,
+      "byte_size": 66272403,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7653364aa0c319758e0a958df6a9912d3071c5995f8b750b42476ef8360a7ab1"
+        "value": "15abf7ebaa9f043fa498c529da6f8740bfc9acbcd8aa2b863706b604ed18ba4d"
       }
     },
     {
@@ -201,10 +201,10 @@
       "metadata": "https://opensidewalkmap.github.io/milan/metadata/tiles/stairways.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 12314200,
+      "byte_size": 12314889,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "22f7621b20c817eee0f2f1170ae29c6a923245529b4e788c2d1694fd4830830d"
+        "value": "8a4d7ed0885afa8ebb7888f2709801c140a12c2ff20f0b76401d31aac0be52b3"
       }
     },
     {
@@ -216,7 +216,7 @@
       "byte_size": 1660,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "580fc168e57bf8dd6dee6960bacf55ad7b33711197fe6cad23b1f2867954a3c1"
+        "value": "c8548f043e757dac5c8c8d7f915e343b9666301414eb092f9c91361bc0ddafe3"
       }
     }
   ],
