@@ -38,7 +38,7 @@
     45.5360893
   ],
   "properties": {
-    "datetime": "2026-12-27T15:27:54Z",
+    "datetime": "2026-12-27T16:40:11Z",
     "title": "Milan — Informal Footways",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/other_footways/informal_footways.parquet.",
     "oswm:state": "current",
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "b649055331e8910a29c23a528206e46037f3dd10813f708a9e2d5662df970ac0",
-      "oswm:byte_size": 310364,
+      "oswm:sha256": "ddb4ac1ae194ac2603b382e97fec34290241de642ac9873401b1a563f0b686ea",
+      "oswm:byte_size": 310356,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,19 +67,8 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "c647bdca26ee4d789bd44b1703e922356fd959d751c7543c3298a44408782271",
+      "oswm:sha256": "18a551db539eaae858d9ae9a410b509be34900bafe6aaf5cf12e334b91b40be4",
       "oswm:byte_size": 5300
-    },
-    "visual": {
-      "href": "https://opensidewalkmap.github.io/milan/data/tiles/informal_footways.pmtiles",
-      "type": "application/vnd.pmtiles",
-      "roles": [
-        "visual"
-      ],
-      "oswm:sha256": "6c4e3d6c326ca109c83b9d48b6b419aa594aee29be7c6a975cdb0ab99c4ff9de",
-      "oswm:byte_size": 13535798,
-      "title": "Display PMTiles",
-      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",
