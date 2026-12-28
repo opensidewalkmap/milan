@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Milan",
-    "generated_at": "2026-12-27T15:32:09.562802+00:00",
+    "generated_at": "2026-12-28T19:41:22.168280+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -705,55 +705,55 @@
         "age": {
             "kind": "numeric",
             "total": 97930,
-            "known": 97901,
-            "unknown": 29,
-            "unknownPercent": 0.03,
+            "known": 97930,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.019165,
-            "max": 22.38193,
-            "mean": 3.149344,
-            "median": 3.474333,
+            "min": 0.005476,
+            "max": 22.384668,
+            "mean": 3.146853,
+            "median": 3.468857,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 35406,
+                    "count": 35529,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25292,
+                    "count": 25227,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 33123,
+                    "count": 33096,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 1482,
+                    "count": 1479,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 854,
+                    "count": 830,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 1744,
+                    "count": 1769,
                     "color": "#440154"
                 }
             ],
@@ -785,48 +785,48 @@
         "n_revs": {
             "kind": "numeric",
             "total": 97930,
-            "known": 97846,
-            "unknown": 29,
-            "unknownPercent": 0.03,
+            "known": 97875,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 55,
             "min": 1.0,
             "max": 47.0,
-            "mean": 2.823897,
+            "mean": 2.825011,
             "median": 2.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 80548,
+                    "count": 80565,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 15005,
+                    "count": 15014,
                     "color": "#51127c"
                 },
                 {
                     "label": "10–<15",
                     "lower": 10.0,
                     "upper": 15.0,
-                    "count": 1867,
+                    "count": 1869,
                     "color": "#832681"
                 },
                 {
                     "label": "15–<20",
                     "lower": 15.0,
                     "upper": 20.0,
-                    "count": 324,
+                    "count": 323,
                     "color": "#b73779"
                 },
                 {
                     "label": "20–<25",
                     "lower": 20.0,
                     "upper": 25.0,
-                    "count": 61,
+                    "count": 62,
                     "color": "#e75263"
                 },
                 {
@@ -840,7 +840,7 @@
                     "label": "30+",
                     "lower": 30.0,
                     "upper": null,
-                    "count": 13,
+                    "count": 14,
                     "color": "#fec488"
                 }
             ],

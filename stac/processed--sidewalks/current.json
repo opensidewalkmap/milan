@@ -38,7 +38,7 @@
     45.535396
   ],
   "properties": {
-    "datetime": "2026-12-27T16:40:11Z",
+    "datetime": "2026-12-28T19:35:34Z",
     "title": "Milan — Sidewalks",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/sidewalks.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 21967,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-26T21:21:21Z",
+    "oswm:source_fetched_at": "2026-12-27T21:21:36Z",
     "oswm:metadata_codebase_commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "69ae021a0ca1306e38b0dd9195292a21a8482510e4bbf321905f384c39b9b2ac",
-      "oswm:byte_size": 2292190,
+      "oswm:sha256": "5b8abbb2073d1708d54d3a309714488da94c78bb722c4af6435ef43fba47b9ff",
+      "oswm:byte_size": 2292533,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,8 +67,19 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "d7c561ceafdfa5dee6dc3d7a582ebd23233c8d0a1988f94b32992f1c0e3f526c",
+      "oswm:sha256": "458c65de31cc9f32fab92c8f7f6423d396f023ab8c0fbf75f4ad3dc319a326b7",
       "oswm:byte_size": 5117
+    },
+    "visual": {
+      "href": "https://opensidewalkmap.github.io/milan/data/tiles/sidewalks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "roles": [
+        "visual"
+      ],
+      "oswm:sha256": "f5ac099960b25802b4720e98dfed822093da4741126377dd3a1855ae1ca88d53",
+      "oswm:byte_size": 66272309,
+      "title": "Display PMTiles",
+      "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
   },
   "oswm:generator": "oswm_codebase.metadata.stac_generation",
