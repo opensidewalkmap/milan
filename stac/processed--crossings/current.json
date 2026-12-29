@@ -9,7 +9,7 @@
     "coordinates": [
       [
         [
-          9.0668579,
+          9.0641587,
           45.3981554
         ],
         [
@@ -21,33 +21,33 @@
           45.5337646
         ],
         [
-          9.0668579,
+          9.0641587,
           45.5337646
         ],
         [
-          9.0668579,
+          9.0641587,
           45.3981554
         ]
       ]
     ]
   },
   "bbox": [
-    9.0668579,
+    9.0641587,
     45.3981554,
     9.2723945,
     45.5337646
   ],
   "properties": {
-    "datetime": "2026-12-28T19:35:34Z",
+    "datetime": "2026-12-29T16:33:23Z",
     "title": "Milan — Crossings",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/crossings.parquet.",
     "oswm:state": "current",
     "oswm:product": "processed--crossings",
     "oswm:datetime_semantics": "product-generation",
     "oswm:footprint": "WGS84 envelope of published feature geometries",
-    "oswm:feature_count": 17728,
+    "oswm:feature_count": 17733,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-27T21:21:36Z",
+    "oswm:source_fetched_at": "2026-12-28T21:21:02Z",
     "oswm:metadata_codebase_commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "5494ebf1e4338cd6c9dbf1b6f8ca3637d885feeb54abdfd3b04df28c04bf8092",
-      "oswm:byte_size": 1637608,
+      "oswm:sha256": "14a8ac8659b7e2cddc4056d12bf3b8ef497de2235266c31e526e4352bdb920ce",
+      "oswm:byte_size": 1636402,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "1ba8340020cbc5e831d437292a10eab99558c67ee3f6a28475d03632f3406667",
+      "oswm:sha256": "251a3cd81032d0d31342422febae9c39f7227c381c9e7ed2ee7ef90d0fc16b0a",
       "oswm:byte_size": 5117
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "b3ad4ed4397404f40b3a01105c652b08fc7ea12a693633c8e03ce91a2b12e97d",
-      "oswm:byte_size": 26037498,
+      "oswm:sha256": "d93c550d49f8f2e20529370660fd821de2dd08be6a2acee836e396024f82966b",
+      "oswm:byte_size": 26045986,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }

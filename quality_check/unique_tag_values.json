@@ -1708,6 +1708,7 @@
             "2026-05-26",
             "2026-10-25",
             "2024-10-14",
+            "2026-12-28",
             "2025-12-12",
             "2026-03-01",
             "2023-10-12",
@@ -3291,6 +3292,9 @@
             "2026-04-11",
             "2024-11-15"
         ],
+        "check_date:tactile_paving": [
+            "2026-12-28"
+        ],
         "traffic_signals:direction": [
             "forward",
             "backward"
@@ -3660,7 +3664,6 @@
             "Piazza Sant'Ambrogio",
             "Piazzale Stefano Türr",
             "Via Albenga",
-            "Via dei Piccolomini",
             "Via privata Giovanni Bertacchi",
             "Passeggiata Umberto Eco",
             "Piazzetta Guido Vergani",
@@ -5524,7 +5527,6 @@
             "7159_16675",
             "6333_46342",
             "6323_31845",
-            "6513_16860",
             "5185_8699",
             "5144_19922",
             "5206_19827",
@@ -7253,9 +7255,6 @@
         ],
         "oneway:psv": [
             "no"
-        ],
-        "name:ko": [
-            "비아 데이 피콜로미니"
         ],
         "conveying": [
             "no",
