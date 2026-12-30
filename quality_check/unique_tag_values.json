@@ -3152,6 +3152,7 @@
             "traffic_island"
         ],
         "leisure": [
+            "park",
             "garden"
         ],
         "landuse": [
