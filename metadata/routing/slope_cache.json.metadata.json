@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-30T16:11:41+00:00",
+    "updated": "2027-01-01T16:47:47+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-29T21:22:51Z",
+      "Data Fetching": "2026-12-31T21:24:20Z",
       "Versioning Data": "2026-12-27T16:39:52Z",
-      "Data Pre-Processing": "2026-12-30T16:04:30Z",
-      "Data Quality Tool": "2026-12-30T16:10:23Z",
-      "Completeness Analysis": "2026-12-30T16:11:24Z",
-      "Statistical Charts": "2026-12-30T16:11:41Z",
+      "Data Pre-Processing": "2027-01-01T16:40:40Z",
+      "Data Quality Tool": "2027-01-01T16:46:30Z",
+      "Completeness Analysis": "2027-01-01T16:47:30Z",
+      "Statistical Charts": "2027-01-01T16:47:47Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
-      "Pipeline Success": "2026-12-29T16:58:46Z",
+      "Pipeline Success": "2026-12-30T16:29:25Z",
       "Wiki check for keys": "2026-12-27T16:56:03Z"
     }
   },
@@ -67,7 +67,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-30T16:11:41+00:00",
+    "generated_at": "2027-01-01T16:47:47+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/milan/data/routing/slope_cache.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 10681486,
+    "byte_size": 10680954,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "cb72ffeb8981dfa969215f9fb00f39d76d774290a22d07e84a6bf09b771aa54b"
+      "value": "8509e1a50ffff5b3e06b951c9bc2abbfa8939ebd30e16bcc6f8a3661b73b486e"
     }
   },
   "links": [

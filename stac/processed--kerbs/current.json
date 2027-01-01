@@ -38,7 +38,7 @@
     45.5337631
   ],
   "properties": {
-    "datetime": "2026-12-30T16:04:30Z",
+    "datetime": "2027-01-01T16:40:40Z",
     "title": "Milan — Kerbs",
     "description": "Cleaned and structured pedestrian-network layers prepared by OSWM. This record describes the GeoParquet distribution at data/processed/kerbs.parquet.",
     "oswm:state": "current",
@@ -47,7 +47,7 @@
     "oswm:footprint": "WGS84 envelope of published feature geometries",
     "oswm:feature_count": 37110,
     "oswm:attribution": "© OpenStreetMap contributors; additional sources are described in the linked metadata.",
-    "oswm:source_fetched_at": "2026-12-29T21:22:51Z",
+    "oswm:source_fetched_at": "2026-12-31T21:24:20Z",
     "oswm:metadata_codebase_commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7"
   },
   "assets": {
@@ -57,8 +57,8 @@
       "roles": [
         "data"
       ],
-      "oswm:sha256": "a938d47a9ae209862a939b1f23380c88ed1ab88629d85d35ba02c084ff079859",
-      "oswm:byte_size": 1076531,
+      "oswm:sha256": "a93f657b460683abc4a8f4033f98a55dc9b36daa056192df37f15eb02f1d4a1d",
+      "oswm:byte_size": 1076647,
       "title": "Analytical GeoParquet"
     },
     "metadata": {
@@ -67,7 +67,7 @@
       "roles": [
         "metadata"
       ],
-      "oswm:sha256": "647cdd47b420eb58de1be9f9e76b1fe355057b3434cd6c4289d1e6a48ad5b927",
+      "oswm:sha256": "167d687065c3e905a0b3f6946fd46dce76304fb802a0537610d3b623f537bea9",
       "oswm:byte_size": 5085
     },
     "visual": {
@@ -76,8 +76,8 @@
       "roles": [
         "visual"
       ],
-      "oswm:sha256": "c24a96b5776e8c15a19d7342d152872f00bc7fea41897b058c82b7f0a2fa8fdb",
-      "oswm:byte_size": 22835726,
+      "oswm:sha256": "213754817c7867c5bc192c020df368492f55147502d6b04a405e7631f33f5359",
+      "oswm:byte_size": 22839373,
       "title": "Display PMTiles",
       "description": "Zoom-dependent display representation; geometry and attributes may differ from the analytical GeoParquet."
     }
